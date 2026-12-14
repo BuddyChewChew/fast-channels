@@ -148,10 +148,6 @@
     <display-name>ONNJ On New Jersey</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/336F890E-53BC-4C93-97F8-5FD73394FF89/3-1x1.png" />
   </channel>
-  <programme start="20261214230331 +0000" stop="20261214233421 +0000" channel="LN_336F890E-53BC-4C93-97F8-5FD73394FF89">
-    <title lang="en">Energy Matters</title>
-    <desc lang="en">On New Jersey (ONNJ) is the state’s only 24/7 live-streaming television channel, delivering local news, political coverage, sports, and community-driven content across digital platforms. For more information, visit ONNJ.com.</desc>
-  </programme>
   <programme start="20261214233421 +0000" stop="20261215000100 +0000" channel="LN_336F890E-53BC-4C93-97F8-5FD73394FF89">
     <title lang="en">Energy Matters</title>
     <desc lang="en">On New Jersey (ONNJ) is the state’s only 24/7 live-streaming television channel, delivering local news, political coverage, sports, and community-driven content across digital platforms. For more information, visit ONNJ.com.</desc>
@@ -165,6 +161,10 @@
     <desc lang="en">On New Jersey (ONNJ) is the state’s only 24/7 live-streaming television channel, delivering local news, political coverage, sports, and community-driven content across digital platforms. For more information, visit ONNJ.com.</desc>
   </programme>
   <programme start="20261215010203 +0000" stop="20261215013052 +0000" channel="LN_336F890E-53BC-4C93-97F8-5FD73394FF89">
+    <title lang="en">Big Little Stories</title>
+    <desc lang="en">On New Jersey (ONNJ) is the state’s only 24/7 live-streaming television channel, delivering local news, political coverage, sports, and community-driven content across digital platforms. For more information, visit ONNJ.com.</desc>
+  </programme>
+  <programme start="20261215013052 +0000" stop="20261215020130 +0000" channel="LN_336F890E-53BC-4C93-97F8-5FD73394FF89">
     <title lang="en">Big Little Stories</title>
     <desc lang="en">On New Jersey (ONNJ) is the state’s only 24/7 live-streaming television channel, delivering local news, political coverage, sports, and community-driven content across digital platforms. For more information, visit ONNJ.com.</desc>
   </programme>
@@ -1372,10 +1372,6 @@
     <display-name>ALF</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/38D9E180-1A43-439F-800D-74268C5EC966/3-1x1.png" />
   </channel>
-  <programme start="20261214231032 +0000" stop="20261214233550 +0000" channel="LN_38D9E180-1A43-439F-800D-74268C5EC966">
-    <title lang="en">Hooray For Mellywood</title>
-    <desc lang="en">A film crew comes to Melmac to film Gordon Shumway's life. Will he be a star or on the cutting room floor?</desc>
-  </programme>
   <programme start="20261214233550 +0000" stop="20261215000252 +0000" channel="LN_38D9E180-1A43-439F-800D-74268C5EC966">
     <title lang="en">The Spy From East Velco</title>
     <desc lang="en">Alf must figure out who the spy his among his friends.</desc>
@@ -1391,6 +1387,10 @@
   <programme start="20261215005547 +0000" stop="20261215012445 +0000" channel="LN_38D9E180-1A43-439F-800D-74268C5EC966">
     <title lang="en">The Slugs Of Wrath</title>
     <desc lang="en">Alf must stop a slug invasion.</desc>
+  </programme>
+  <programme start="20261215012445 +0000" stop="20261215015205 +0000" channel="LN_38D9E180-1A43-439F-800D-74268C5EC966">
+    <title lang="en">Housesitting For Pokipsi</title>
+    <desc lang="en">After Gordon's insults about Madame Pokipsi get out of hand, he is stuck housesitting for the Madame.</desc>
   </programme>
   <channel id="LN_2C7D3071-F7F4-4039-8FAB-195FA86E22B5">
     <display-name>Three Stooges+</display-name>
@@ -1662,10 +1662,6 @@ beauty contest winner loses her balance.</desc>
     <display-name>Just For Laughs Gags</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/8B382916-6958-4C22-98BF-3F3CD781A4A9/3-1x1.png" />
   </channel>
-  <programme start="20261214230600 +0000" stop="20261214233600 +0000" channel="LN_8B382916-6958-4C22-98BF-3F3CD781A4A9">
-    <title lang="en">Just for Laughs Gags</title>
-    <desc lang="en">Candid camera pranks Just for Laughs Gags.</desc>
-  </programme>
   <programme start="20261214233600 +0000" stop="20261215000600 +0000" channel="LN_8B382916-6958-4C22-98BF-3F3CD781A4A9">
     <title lang="en">Just for Laughs Gags</title>
     <desc lang="en">Reality bends as invisible pedestrians stop traffic, a gooey hand jumps out of a bowl, and a flirtatious clerk turns customer service into performance art.</desc>
@@ -1681,6 +1677,10 @@ beauty contest winner loses her balance.</desc>
   <programme start="20261215010600 +0000" stop="20261215013700 +0000" channel="LN_8B382916-6958-4C22-98BF-3F3CD781A4A9">
     <title lang="en">Just for Laughs Gags</title>
     <desc lang="en">A real snake slithers into a fake snake factory, a priest suffers a wardrobe mishap, and a playground prank leaves everyone blushing.</desc>
+  </programme>
+  <programme start="20261215013700 +0000" stop="20261215020700 +0000" channel="LN_8B382916-6958-4C22-98BF-3F3CD781A4A9">
+    <title lang="en">Just for Laughs Gags</title>
+    <desc lang="en">Things heat up when headphones catch fire mid-interview, a chatty woman asks for help, and a delivery man gets way too comfortable.</desc>
   </programme>
   <channel id="LN_421B7C8F-0DF8-4769-BF8F-F79DD74C31E8">
     <display-name>Comedy Plus</display-name>
@@ -2046,10 +2046,6 @@ beauty contest winner loses her balance.</desc>
     <display-name>Cosmic Frontiers</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/98BB142C-3E04-4D9C-924F-A4DAD0410741/3-1x1.png" />
   </channel>
-  <programme start="20261214230256 +0000" stop="20261214233440 +0000" channel="LN_98BB142C-3E04-4D9C-924F-A4DAD0410741">
-    <title lang="en">Cosmic Journeys</title>
-    <desc lang="en">Ride along on dramatic balloon flights into colorful geomagnetic storms to help revolutionize space travel.</desc>
-  </programme>
   <programme start="20261214233440 +0000" stop="20261215000553 +0000" channel="LN_98BB142C-3E04-4D9C-924F-A4DAD0410741">
     <title lang="en">Cosmic Journeys</title>
     <desc lang="en">Cosmologists were stunned to learn the universe is flying apart in all directions at an ever-increasing rate.</desc>
@@ -2065,6 +2061,10 @@ beauty contest winner loses her balance.</desc>
   <programme start="20261215010808 +0000" stop="20261215013915 +0000" channel="LN_98BB142C-3E04-4D9C-924F-A4DAD0410741">
     <title lang="en">Cosmic Journeys</title>
     <desc lang="en">There are plans to send spacecraft to the Moon to find resources that may one day allow humans to live there.</desc>
+  </programme>
+  <programme start="20261215013915 +0000" stop="20261215021021 +0000" channel="LN_98BB142C-3E04-4D9C-924F-A4DAD0410741">
+    <title lang="en">Cosmic Journeys</title>
+    <desc lang="en">What are scientists learning about the history of the Moon and its relationship to the development of Earth?</desc>
   </programme>
   <channel id="LN_DF94EDDF-F261-4ED9-8356-592D99E6A40B">
     <display-name>Historian</display-name>
@@ -2670,10 +2670,6 @@ beauty contest winner loses her balance.</desc>
     <display-name>In Touch+</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/C59E1BA3-BC22-4CDA-BD58-75F78895A7AF/3-1x1.png" />
   </channel>
-  <programme start="20261214225957 +0000" stop="20261214233548 +0000" channel="LN_C59E1BA3-BC22-4CDA-BD58-75F78895A7AF">
-    <title lang="en">Passion with Louie Giglio</title>
-    <desc lang="en">Sun Stand Still</desc>
-  </programme>
   <programme start="20261214233548 +0000" stop="20261215000002 +0000" channel="LN_C59E1BA3-BC22-4CDA-BD58-75F78895A7AF">
     <title lang="en">Godly Goosebumps</title>
     <desc lang="en">Pastor Dudley Rutherford shares Raul’s powerful testimony of overcoming a tragic childhood.</desc>
@@ -2689,6 +2685,10 @@ beauty contest winner loses her balance.</desc>
   <programme start="20261215013013 +0000" stop="20261215020012 +0000" channel="LN_C59E1BA3-BC22-4CDA-BD58-75F78895A7AF">
     <title lang="en">Dr. Jack Graham</title>
     <desc lang="en">No room for Jesus then. Will you make room for Him now?</desc>
+  </programme>
+  <programme start="20261215020012 +0000" stop="20261215021337 +0000" channel="LN_C59E1BA3-BC22-4CDA-BD58-75F78895A7AF">
+    <title lang="en">QAVA</title>
+    <desc lang="en">An Introduction</desc>
   </programme>
   <channel id="LN_EE1BDF9D-693D-44CC-98E4-4C922FE0618B">
     <display-name>Elevation Church Network</display-name>
@@ -4900,10 +4900,6 @@ Part of the Locked On Podcast Network.</desc>
     <display-name>ONNJ On New Jersey</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/7AA30D66-C290-4871-874A-D6C8764FE96A/3-1x1.png" />
   </channel>
-  <programme start="20261214230331 +0000" stop="20261214233421 +0000" channel="LN_7AA30D66-C290-4871-874A-D6C8764FE96A">
-    <title lang="en">Energy Matters</title>
-    <desc lang="en">On New Jersey (ONNJ) is the state’s only 24/7 live-streaming television channel, delivering local news, political coverage, sports, and community-driven content across digital platforms. For more information, visit ONNJ.com.</desc>
-  </programme>
   <programme start="20261214233421 +0000" stop="20261215000100 +0000" channel="LN_7AA30D66-C290-4871-874A-D6C8764FE96A">
     <title lang="en">Energy Matters</title>
     <desc lang="en">On New Jersey (ONNJ) is the state’s only 24/7 live-streaming television channel, delivering local news, political coverage, sports, and community-driven content across digital platforms. For more information, visit ONNJ.com.</desc>
@@ -4917,6 +4913,10 @@ Part of the Locked On Podcast Network.</desc>
     <desc lang="en">On New Jersey (ONNJ) is the state’s only 24/7 live-streaming television channel, delivering local news, political coverage, sports, and community-driven content across digital platforms. For more information, visit ONNJ.com.</desc>
   </programme>
   <programme start="20261215010203 +0000" stop="20261215013052 +0000" channel="LN_7AA30D66-C290-4871-874A-D6C8764FE96A">
+    <title lang="en">Big Little Stories</title>
+    <desc lang="en">On New Jersey (ONNJ) is the state’s only 24/7 live-streaming television channel, delivering local news, political coverage, sports, and community-driven content across digital platforms. For more information, visit ONNJ.com.</desc>
+  </programme>
+  <programme start="20261215013052 +0000" stop="20261215020130 +0000" channel="LN_7AA30D66-C290-4871-874A-D6C8764FE96A">
     <title lang="en">Big Little Stories</title>
     <desc lang="en">On New Jersey (ONNJ) is the state’s only 24/7 live-streaming television channel, delivering local news, political coverage, sports, and community-driven content across digital platforms. For more information, visit ONNJ.com.</desc>
   </programme>
@@ -5260,10 +5260,6 @@ Part of the Locked On Podcast Network.</desc>
     <display-name>WFXT (FOX) News 25 Boston, MA</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/CD6FBCE3-AAE2-4602-8CBD-7C26B897243C/3-1x1.png" />
   </channel>
-  <programme start="20261214230000 +0000" stop="20261214233500 +0000" channel="LN_CD6FBCE3-AAE2-4602-8CBD-7C26B897243C">
-    <title lang="en">Live Local News</title>
-    <desc lang="en">Boston 25 News brings you local breaking news, severe weather coverage, and live events 24/7 from Boston, New Hampshire, and all of New England.</desc>
-  </programme>
   <programme start="20261214233500 +0000" stop="20261215000000 +0000" channel="LN_CD6FBCE3-AAE2-4602-8CBD-7C26B897243C">
     <title lang="en">National News Now</title>
     <desc lang="en">National headlines from reporters who are embedded in the communities they cover.</desc>
@@ -5279,6 +5275,10 @@ Part of the Locked On Podcast Network.</desc>
   <programme start="20261215011000 +0000" stop="20261215013500 +0000" channel="LN_CD6FBCE3-AAE2-4602-8CBD-7C26B897243C">
     <title lang="en">Finding Answers</title>
     <desc lang="en">Boston 25 News brings you local breaking news, severe weather coverage, and live events 24/7 from Boston, New Hampshire, and all of New England.</desc>
+  </programme>
+  <programme start="20261215013500 +0000" stop="20261215015500 +0000" channel="LN_CD6FBCE3-AAE2-4602-8CBD-7C26B897243C">
+    <title lang="en">National News Now</title>
+    <desc lang="en">National headlines from reporters who are embedded in the communities they cover.</desc>
   </programme>
   <channel id="LN_610F35DD-5E05-4E3D-BCA8-AAA00B96A7FD">
     <display-name>Very New Hampshire by WMUR</display-name>
@@ -5500,10 +5500,6 @@ Part of the Locked On Podcast Network.</desc>
     <display-name>WFTV (ABC) News 9 Orlando, FL</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/6C752984-0F88-4C23-9872-503354F92E63/3-1x1.png" />
   </channel>
-  <programme start="20261214230000 +0000" stop="20261214233500 +0000" channel="LN_6C752984-0F88-4C23-9872-503354F92E63">
-    <title lang="en">Live Local News</title>
-    <desc lang="en">Channel 9 Eyewitness News brings you local breaking news, Severe Weather Team 9 coverage, and live events 24/7 from Orlando and Central Florida.</desc>
-  </programme>
   <programme start="20261214233500 +0000" stop="20261215000000 +0000" channel="LN_6C752984-0F88-4C23-9872-503354F92E63">
     <title lang="en">National News Now</title>
     <desc lang="en">Channel 9 Eyewitness News brings you local breaking news, Severe Weather Team 9 coverage, and live events 24/7 from Orlando and Central Florida.</desc>
@@ -5517,6 +5513,10 @@ Part of the Locked On Podcast Network.</desc>
     <desc lang="en">Channel 9 Eyewitness News brings you local breaking news, Severe Weather Team 9 coverage, and live events 24/7 from Orlando and Central Florida.</desc>
   </programme>
   <programme start="20261215010000 +0000" stop="20261215013000 +0000" channel="LN_6C752984-0F88-4C23-9872-503354F92E63">
+    <title lang="en">Latest Local News</title>
+    <desc lang="en">Channel 9 Eyewitness News brings you local breaking news, Severe Weather Team 9 coverage, and live events 24/7 from Orlando and Central Florida.</desc>
+  </programme>
+  <programme start="20261215013000 +0000" stop="20261215020000 +0000" channel="LN_6C752984-0F88-4C23-9872-503354F92E63">
     <title lang="en">Latest Local News</title>
     <desc lang="en">Channel 9 Eyewitness News brings you local breaking news, Severe Weather Team 9 coverage, and live events 24/7 from Orlando and Central Florida.</desc>
   </programme>
@@ -6436,10 +6436,6 @@ Part of the Locked On Podcast Network.</desc>
     <display-name>WJAX (CBS) News 47 Jacksonville, FL</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/6AB5D7CE-8F9F-4FA1-94F1-1672F8DAD1FA/3-1x1.png" />
   </channel>
-  <programme start="20261214230000 +0000" stop="20261214233500 +0000" channel="LN_6AB5D7CE-8F9F-4FA1-94F1-1672F8DAD1FA">
-    <title lang="en">Live Local News</title>
-    <desc lang="en">Live newscast covering important local topics and events.</desc>
-  </programme>
   <programme start="20261214233500 +0000" stop="20261215000500 +0000" channel="LN_6AB5D7CE-8F9F-4FA1-94F1-1672F8DAD1FA">
     <title lang="en">National News Now</title>
     <desc lang="en">Action News Jax brings you local breaking news, First Alert Weather coverage and live events 24/7 from all of Jacksonville.</desc>
@@ -6454,6 +6450,10 @@ Part of the Locked On Podcast Network.</desc>
   </programme>
   <programme start="20261215011500 +0000" stop="20261215014000 +0000" channel="LN_6AB5D7CE-8F9F-4FA1-94F1-1672F8DAD1FA">
     <title lang="en">Justice Rules</title>
+    <desc lang="en">Action News Jax brings you local breaking news, First Alert Weather coverage and live events 24/7 from all of Jacksonville.</desc>
+  </programme>
+  <programme start="20261215014000 +0000" stop="20261215020500 +0000" channel="LN_6AB5D7CE-8F9F-4FA1-94F1-1672F8DAD1FA">
+    <title lang="en">Latest Local News</title>
     <desc lang="en">Action News Jax brings you local breaking news, First Alert Weather coverage and live events 24/7 from all of Jacksonville.</desc>
   </programme>
   <channel id="LN_4E69962A-82F4-4F03-91C7-B6A43EA85C04">
