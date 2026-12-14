@@ -29,7 +29,7 @@ jobs:
           # LOCALNOW_DMA: "501"     # pin DMA; runner IPs geo-detect unreliably
           LOCALNOW_MARKET: "nyNewYorkCity,pbs-wnet"
           # HTTPS_PROXY: "http://host:port"   # US proxy, only if needed
-        run: python localnow/generate.py
+        run: python generate.py
 
       - name: Commit & push
         run: |
