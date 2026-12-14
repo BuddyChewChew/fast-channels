@@ -23,8 +23,8 @@ from xml.etree.ElementTree import Element, SubElement, ElementTree, indent
 # Config
 # ---------------------------------------------------------------------------
 RESOLVE_STREAMS = True          # set False to keep localnow:// URLs
-OUTPUT_M3U = "localnow.m3u"
-OUTPUT_XML = "epg.xml"
+OUTPUT_M3U = "localnow/localnow.m3u"
+OUTPUT_XML = "localnow/epg.xml"
 DMA_OVERRIDE = os.getenv("LOCALNOW_DMA", "")          # optional
 MARKET_OVERRIDE = os.getenv("LOCALNOW_MARKET", "")    # optional
 
