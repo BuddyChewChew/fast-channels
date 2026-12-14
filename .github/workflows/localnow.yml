@@ -2,14 +2,15 @@ name: LocalNow Playlist + EPG
 
 on:
   schedule:
-    - cron: "0 * * * *"   # every hour on the hour (UTC)
-  workflow_dispatch:      # manual run
+    - cron: "0 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write          # github-actions[bot] needs this to git push
 
 jobs:
   generate:
     runs-on: ubuntu-latest
-    # Optional: pin a US region if you use larger runners or self-hosted
-    # runs-on: [self-hosted, us]
 
     steps:
       - name: Checkout
@@ -25,10 +26,9 @@ jobs:
 
       - name: Generate M3U + XMLTV
         env:
-          # Optional overrides
-          # LOCALNOW_DMA: "501"
-          # LOCALNOW_MARKET: "nyNewYorkCity,pbs-wnet,..."
-          # HTTP_PROXY / HTTPS_PROXY if you have a US proxy
+          # LOCALNOW_DMA: "501"     # pin DMA; runner IPs geo-detect unreliably
+          LOCALNOW_MARKET: "nyNewYorkCity,pbs-wnet"
+          # HTTPS_PROXY: "http://host:port"   # US proxy, only if needed
         run: python generate_localnow.py
 
       - name: Commit & push
