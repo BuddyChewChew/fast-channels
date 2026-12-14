@@ -28,6 +28,17 @@ OUTPUT_XML = "localnow/epg.xml"
 DMA_OVERRIDE = os.getenv("LOCALNOW_DMA", "")          # optional
 MARKET_OVERRIDE = os.getenv("LOCALNOW_MARKET", "")    # optional
 
+# Public URL of the committed EPG file, embedded in the M3U header (url-tvg).
+# GITHUB_REPOSITORY / GITHUB_REF_NAME are set automatically by GitHub Actions;
+# LOCALNOW_EPG_URL (if set) wins over both. Falls back to plain "#EXTM3U" for local runs.
+_repo = os.getenv("GITHUB_REPOSITORY", "")             # e.g. "you/your-repo"
+_ref = os.getenv("GITHUB_REF_NAME", "main")            # branch the run is on
+EPG_PUBLIC_URL = os.getenv("LOCALNOW_EPG_URL", "") or (
+    f"https://raw.githubusercontent.com/{_repo}/{_ref}/localnow/epg.xml"
+    if _repo
+    else ""
+)
+
 # ---------------------------------------------------------------------------
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
 log = logging.getLogger("localnow")
@@ -183,7 +194,8 @@ def resolve_stream(video_id: str, slug: Optional[str] = None) -> Optional[str]:
 
 
 def build_m3u(channels: List[Dict[str, Any]]) -> str:
-    lines = ["#EXTM3U"]
+    header = f'#EXTM3U url-tvg="{EPG_PUBLIC_URL}"' if EPG_PUBLIC_URL else "#EXTM3U"
+    lines = [header]
     for ch in channels:
         vid = str(ch.get("video_id") or ch.get("_id") or "").strip()
         if not vid:
