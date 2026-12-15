@@ -1,25 +1,16 @@
-name: Roku Channels Playlist + EPG
+name: LG Channels Playlist + EPG
 
 on:
   schedule:
-    # - cron: "50 4 * * *"  # daily 10 min before 05:00 UTC (run finishes by 05:00)
-    # Roku playback URLs (JWT + session token) expire ~6h after each run, so a
-    # daily run leaves dead streams most of the day. For a 24/7-playable
-    # playlist switch to (and comment out the line above):
-    - cron: "50 4,10,16,22 * * *"  # every 6 hours
-  workflow_dispatch:      # manual run
+    - cron: "50 */2 * * *"  # every 2 hours at :50 UTC
+  workflow_dispatch:        # manual run
 
 permissions:
   contents: write
 
-concurrency:
-  group: roku-generate
-  cancel-in-progress: false
-
 jobs:
   generate:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -30,11 +21,11 @@ jobs:
       - name: Install dependencies
         run: pip install requests
       - name: Generate M3U + XMLTV
-        run: python roku/generate.py
+        run: python lg/generate.py
       - name: Commit & push
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add roku/roku.m3u roku/roku-epg.xml
-          git diff --cached --quiet || git commit -m "Update Roku Channels playlist + EPG $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          git add lg/lg-channels.m3u lg/epg.xml
+          git commit -m "Update LG Channels playlist + EPG $(date -u +%Y-%m-%dT%H:%M:%SZ)"
           git push
