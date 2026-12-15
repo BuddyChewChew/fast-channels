@@ -5,3 +5,5 @@ I will be moving and updating scripts to this repo.
 ⭐ **BUZZFEEDTV** (LOCALNOW): https://raw.githubusercontent.com/BuddyChewChew/fast-channels/refs/heads/main/localnow/localnow.m3u (EPG is only a two hour window.)
 
 ⭐ **LG:** https://raw.githubusercontent.com/BuddyChewChew/fast-channels/refs/heads/main/lg/lg-channels.m3u (US Channels) GEO Blocked.
+
+⭐ **ROKU:** https://raw.githubusercontent.com/BuddyChewChew/fast-channels/refs/heads/main/roku/roku.m3u
