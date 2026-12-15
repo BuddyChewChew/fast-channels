@@ -1,4 +1,4 @@
-[![LG Channels Playlist + EPG](https://github.com/BuddyChewChew/fast-channels/actions/workflows/lg.yml/badge.svg)](https://github.com/BuddyChewChew/fast-channels/actions/workflows/lg.yml)[![LocalNow Playlist + EPG](https://github.com/BuddyChewChew/fast-channels/actions/workflows/localnow.yml/badge.svg)](https://github.com/BuddyChewChew/fast-channels/actions/workflows/localnow.yml)
+[![LG Channels Playlist + EPG](https://github.com/BuddyChewChew/fast-channels/actions/workflows/lg.yml/badge.svg)](https://github.com/BuddyChewChew/fast-channels/actions/workflows/lg.yml)[![LocalNow Playlist + EPG](https://github.com/BuddyChewChew/fast-channels/actions/workflows/localnow.yml/badge.svg)](https://github.com/BuddyChewChew/fast-channels/actions/workflows/localnow.yml)[![Roku Channels Playlist + EPG](https://github.com/BuddyChewChew/fast-channels/actions/workflows/roku.yml/badge.svg)](https://github.com/BuddyChewChew/fast-channels/actions/workflows/roku.yml)
 
 I will be moving and updating scripts to this repo.
 
