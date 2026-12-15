@@ -23,7 +23,7 @@ from typing import Any, Dict, List, Optional
 from urllib.parse import quote
 
 import requests
-from xml.etree.ElementTree import Element, SubElement, ElementTree, indent
+from xml.etree.ElementTree import Comment, Element, SubElement, ElementTree, indent
 
 # ---------------------------------------------------------------------------
 # Config
@@ -362,11 +362,15 @@ def main() -> int:
         if out_dir:
             os.makedirs(out_dir, exist_ok=True)
 
+        generated_at = datetime.now(timezone.utc).isoformat(timespec="seconds")
+        m3u = build_m3u(channels)
+        header, _, body = m3u.partition("\n")
         with open(OUTPUT_M3U, "w", encoding="utf-8") as f:
-            f.write(build_m3u(channels))
+            f.write(f"{header}\n# Generated: {generated_at}\n{body}")
         log.info("Wrote %s", OUTPUT_M3U)
 
         tree = build_xmltv(channels, programs)
+        tree.getroot().insert(0, Comment(f" Generated at {generated_at} "))
         indent(tree, space="  ")
         tree.write(OUTPUT_XML, encoding="utf-8", xml_declaration=True)
         log.info("Wrote %s", OUTPUT_XML)
