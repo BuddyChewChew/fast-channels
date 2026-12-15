@@ -3,6 +3,10 @@ name: Roku Channels Playlist + EPG
 on:
   schedule:
     - cron: "50 4 * * *"  # daily 10 min before 05:00 UTC (run finishes by 05:00)
+    # Roku playback URLs (JWT + session token) expire ~6h after each run, so a
+    # daily run leaves dead streams most of the day. For a 24/7-playable
+    # playlist switch to (and comment out the line above):
+    # - cron: "50 4,10,16,22 * * *"  # every 6 hours
   workflow_dispatch:      # manual run
 
 permissions:
