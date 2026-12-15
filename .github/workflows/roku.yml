@@ -1,0 +1,36 @@
+name: Roku Channels Playlist + EPG
+
+on:
+  schedule:
+    - cron: "50 4 * * *"  # daily 10 min before 05:00 UTC (run finishes by 05:00)
+  workflow_dispatch:      # manual run
+
+permissions:
+  contents: write
+
+concurrency:
+  group: roku-generate
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install requests
+      - name: Generate M3U + XMLTV
+        run: python roku/generate.py
+      - name: Commit & push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add roku/roku.m3u roku/roku-epg.xml
+          git diff --cached --quiet || git commit -m "Update Roku Channels playlist + EPG $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          git push
