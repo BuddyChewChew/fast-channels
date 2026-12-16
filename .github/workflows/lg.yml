@@ -2,7 +2,7 @@ name: LG Channels Playlist + EPG
 
 on:
   schedule:
-    - cron: "50 */2 * * *"  # every 2 hours at :50 UTC
+    - cron: "33 */2 * * *"  # every 2 hours at :33 UTC
   workflow_dispatch:        # manual run
 
 permissions:
@@ -14,18 +14,25 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+
       - name: Install dependencies
         run: pip install requests
+
       - name: Generate M3U + XMLTV
         run: python lg/generate.py
+
       - name: Commit & push
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add lg/lg-channels.m3u lg/epg.xml
-          git diff --cached --quiet || git commit -m "Update LG Channels playlist + EPG $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-          git push
+          if ! git diff --cached --quiet; then
+            git commit -m "Update LG Channels playlist + EPG $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            git pull --rebase origin main
+            git push
+          fi
