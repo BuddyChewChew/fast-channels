@@ -148,10 +148,6 @@
     <display-name>ONNJ On New Jersey</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/336F890E-53BC-4C93-97F8-5FD73394FF89/3-1x1.png" />
   </channel>
-  <programme start="20270102043219 +0000" stop="20270102050030 +0000" channel="LN_336F890E-53BC-4C93-97F8-5FD73394FF89">
-    <title lang="en">New Jersey Politics with Laura Jones</title>
-    <desc lang="en">Host Laura Jones speaks with Essex County Commissioner Brendan Gill about Governor Sherrill’s first year and looks ahead to the 2027 legislative elections. Plus, Assemblywoman Aura Dunn discusses New Jersey’s child care costs and her plan for preschool vouchers.</desc>
-  </programme>
   <programme start="20270102050030 +0000" stop="20270102053234 +0000" channel="LN_336F890E-53BC-4C93-97F8-5FD73394FF89">
     <title lang="en">ONNJ Sports</title>
     <desc lang="en">Will there be baseball in 2027? Former Phillies All-Star Mike Lieberthal, whose rookie year ended with the 1994 strike, talks about the MLB labor standoff, the salary-cap fight, and the Phillies’ chances this year. Only on ONNJ Sports.</desc>
@@ -168,14 +164,14 @@
     <title lang="en">New Jersey Politics with Laura Jones</title>
     <desc lang="en">For more than 50 years, Rider University has hosted American Legion Jersey Boys State, one of the nation’s premier civic education programs. Now, delegates who complete it can earn three transferable college credits through a new companion course on New Jersey politics and government. Host Laura Jones speaks with Micah Rasmussen, Director of Rider’s Rebovich Institute for New Jersey Politics, about the exciting opportunity. Plus, New Jersey families are grappling with soaring childcare costs. Yarrow Willman-Cole, Workplace Justice Program Director at New Jersey Citizen Action, joins Laura to discuss why the Child Care Assistance Program remains a vital lifeline for low-income working families.</desc>
   </programme>
+  <programme start="20270102070030 +0000" stop="20270102072958 +0000" channel="LN_336F890E-53BC-4C93-97F8-5FD73394FF89">
+    <title lang="en">Your New Jersey</title>
+    <desc lang="en">This week on Your New Jersey, we’re celebrating women across the Garden State with powerful stories, vital conversations, and community connection. First, Host Lisa Marie Falbo heads to NJPAC in Newark for Let’s Talk Women’s Health &amp; Wellness—an inspiring event focused on empowering women through expert-led discussions on medical care, self-care, and the power of community. Then in Paramus, the Demystify Menopause event creates a safe space for women to break the silence around menopause, learn from experts, and connect with others. Hosted by T.H. Irwin of Women for Women, the event featured speakers like journalist Tamsen Fadal and Dr. Tracy Verrico, Board-Certified OBGYN at BonDoy Gyno. Back in the studio, Lisa Marie sits down with Danielle Sherman-Lazar of Tenafly—mental health advocate, author of Mothers Are Made, and social media entrepreneur—to talk about the honest, often unspoken realities of motherhood and how embracing those challenges leads to stronger families.</desc>
+  </programme>
   <channel id="LN_FD59AFF2-3B80-4822-9C61-33433DFE8203">
     <display-name>Telemundo Noticias Noreste</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/FD59AFF2-3B80-4822-9C61-33433DFE8203/3-1x1.png" />
   </channel>
-  <programme start="20270102043500 +0000" stop="20270102050300 +0000" channel="LN_FD59AFF2-3B80-4822-9C61-33433DFE8203">
-    <title lang="en">Acceso Total Nacional</title>
-    <desc lang="en">Las noticias de última hora, temas locales, el tiempo en el Noreste.</desc>
-  </programme>
   <programme start="20270102050300 +0000" stop="20270102053200 +0000" channel="LN_FD59AFF2-3B80-4822-9C61-33433DFE8203">
     <title lang="en">12AM: Noticiero Telemundo Filadelfia en la Noche</title>
     <desc lang="en">Las noticias de última hora, temas locales, el tiempo en el Noreste.</desc>
@@ -190,6 +186,10 @@
   </programme>
   <programme start="20270102064000 +0000" stop="20270102071500 +0000" channel="LN_FD59AFF2-3B80-4822-9C61-33433DFE8203">
     <title lang="en">1:30AM: Noticiero Telemundo Nueva York en la Noche</title>
+    <desc lang="en">Las noticias de última hora, temas locales, el tiempo en el Noreste.</desc>
+  </programme>
+  <programme start="20270102071500 +0000" stop="20270102074500 +0000" channel="LN_FD59AFF2-3B80-4822-9C61-33433DFE8203">
+    <title lang="en">Acceso Total Nacional</title>
     <desc lang="en">Las noticias de última hora, temas locales, el tiempo en el Noreste.</desc>
   </programme>
   <channel id="LN_B2DACF04-EB66-492A-96BE-DC13E160C5EE">
@@ -340,10 +340,6 @@
     <display-name>The Bob Ross Channel</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/CF478ED2-CE98-4C90-B325-62095E95CBF7/3-1x1.png" />
   </channel>
-  <programme start="20270102044000 +0000" stop="20270102051500 +0000" channel="LN_CF478ED2-CE98-4C90-B325-62095E95CBF7">
-    <title lang="en">The Joy of Painting with Bob Ross</title>
-    <desc lang="en">Bob Ross brings springtime to the canvas, all around a tiny cabin set in a landscape of hazy green hills and cottony clouds.</desc>
-  </programme>
   <programme start="20270102051500 +0000" stop="20270102055000 +0000" channel="LN_CF478ED2-CE98-4C90-B325-62095E95CBF7">
     <title lang="en">The Joy of Painting with Bob Ross</title>
     <desc lang="en">Today Bob Ross creates a fantastic southwestern mountain scene with spectacular red peaks looming over a lazy, tree-lined stream.</desc>
@@ -360,14 +356,14 @@
     <title lang="en">The Joy of Painting with Bob Ross</title>
     <desc lang="en">Take a walk with Bob Ross today, over a sweet old footbridge, across a little creek asplashin through the woodlands.</desc>
   </programme>
+  <programme start="20270102073500 +0000" stop="20270102081000 +0000" channel="LN_CF478ED2-CE98-4C90-B325-62095E95CBF7">
+    <title lang="en">The Joy of Painting with Bob Ross</title>
+    <desc lang="en">Todays beautiful Bob Ross painting focuses on both an awesome cloudy sky, and a turbulent sea of crashing waves.</desc>
+  </programme>
   <channel id="LN_0D984558-B866-4F2E-A424-3CEE79AC0A67">
     <display-name>MagellanTV Wildest</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/0D984558-B866-4F2E-A424-3CEE79AC0A67/3-1x1.png" />
   </channel>
-  <programme start="20270102040540 +0000" stop="20270102050348 +0000" channel="LN_0D984558-B866-4F2E-A424-3CEE79AC0A67">
-    <title lang="en">Wildlife Icons</title>
-    <desc lang="en">Get an in-depth look into the lives of the most powerful land mammals on earth.</desc>
-  </programme>
   <programme start="20270102050348 +0000" stop="20270102060202 +0000" channel="LN_0D984558-B866-4F2E-A424-3CEE79AC0A67">
     <title lang="en">Wildlife Icons</title>
     <desc lang="en">See how pack animals rely on teamwork to survive the African savanna.</desc>
@@ -383,6 +379,10 @@
   <programme start="20270102073023 +0000" stop="20270102080035 +0000" channel="LN_0D984558-B866-4F2E-A424-3CEE79AC0A67">
     <title lang="en">Wild Wild East</title>
     <desc lang="en">Join forces with crustaceans and their human allies to battle climate change.</desc>
+  </programme>
+  <programme start="20270102080035 +0000" stop="20270102085843 +0000" channel="LN_0D984558-B866-4F2E-A424-3CEE79AC0A67">
+    <title lang="en">Secrets Of Wild Australia</title>
+    <desc lang="en">Quokkas and quolls highlight the differences within a unique group of species.</desc>
   </programme>
   <channel id="LN_6D30170C-D7B3-46A2-8C1F-302D8399F44D">
     <display-name>Free Movies Plus</display-name>
@@ -556,10 +556,6 @@
     <display-name>60 Minutes</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/324D86DB-0F5E-4035-A08B-80897A293C0D/3-1x1.png" />
   </channel>
-  <programme start="20270102040300 +0000" stop="20270102050200 +0000" channel="LN_324D86DB-0F5E-4035-A08B-80897A293C0D">
-    <title lang="en">60 Minutes</title>
-    <desc lang="en">A decades-old government classification for substances in food and why some are calling for change.</desc>
-  </programme>
   <programme start="20270102050200 +0000" stop="20270102055300 +0000" channel="LN_324D86DB-0F5E-4035-A08B-80897A293C0D">
     <title lang="en">60 Minutes</title>
     <desc lang="en">America's #1 news program and most successful TV news magazine.</desc>
@@ -575,6 +571,10 @@
   <programme start="20270102065300 +0000" stop="20270102070200 +0000" channel="LN_324D86DB-0F5E-4035-A08B-80897A293C0D">
     <title lang="en">60 Minutes Overtime</title>
     <desc lang="en">Visiting Petit H, a distinct part of Hermès that gives overstocked and imperfect items new life.</desc>
+  </programme>
+  <programme start="20270102070200 +0000" stop="20270102080000 +0000" channel="LN_324D86DB-0F5E-4035-A08B-80897A293C0D">
+    <title lang="en">60 Minutes</title>
+    <desc lang="en">Reports on wildlife.</desc>
   </programme>
   <channel id="LN_86E3E9D2-5FD4-483A-8B7A-BA82C8830CC4">
     <display-name>Scripps News</display-name>
@@ -820,10 +820,6 @@
     <display-name>The Don Lemon Channel</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/FFC12EAC-4763-4A35-929E-1CAE65C53061/3-1x1.png" />
   </channel>
-  <programme start="20270102041419 +0000" stop="20270102050224 +0000" channel="LN_FFC12EAC-4763-4A35-929E-1CAE65C53061">
-    <title lang="en">Nobody Here Surrenders! Cuba Defies Trump After Havana Bombing - Is War Next?</title>
-    <desc lang="en">Don Lemon examines Cuba's response to reported U.S. military strikes.</desc>
-  </programme>
   <programme start="20270102050224 +0000" stop="20270102054500 +0000" channel="LN_FFC12EAC-4763-4A35-929E-1CAE65C53061">
     <title lang="en">The Heartbreak and Perseverance of Whoopi Goldberg</title>
     <desc lang="en">Whoopi Goldberg discusses her family, grief, childhood, career, drug use, weight loss, and Star Trek.</desc>
@@ -840,38 +836,38 @@
     <title lang="en">Will Trump Round Up White Men Next?</title>
     <desc lang="en">Don Lemon examines whether anti-extremism policies will be applied consistently.</desc>
   </programme>
+  <programme start="20270102081329 +0000" stop="20270102091139 +0000" channel="LN_FFC12EAC-4763-4A35-929E-1CAE65C53061">
+    <title lang="en">Trinidad’s PM Keeps Choosing Trump Over The Caribbean - Is She A Sell Out?</title>
+    <desc lang="en">Don Lemon examines Trinidad's ties to Trump and concerns about Caribbean sovereignty.</desc>
+  </programme>
   <channel id="LN_8769310B-908B-4288-A631-742D5E88C492">
     <display-name>MeidasTouch Network</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/8769310B-908B-4288-A631-742D5E88C492/3-1x1.png" />
   </channel>
-  <programme start="20270102045724 +0000" stop="20270102050325 +0000" channel="LN_8769310B-908B-4288-A631-742D5E88C492">
-    <title lang="en">Trump Goes Into Hiding as Democrats Go on Offense Against Him + time adjustment</title>
-    <desc lang="en">Democrats must act audaciously to fix the system and hold Trump accountable.</desc>
+  <programme start="20270102050325 +0000" stop="20270102052634 +0000" channel="LN_8769310B-908B-4288-A631-742D5E88C492">
+    <title lang="en">Iran Responds as War Explodes</title>
+    <desc lang="en">MeidasTouch host Ben Meiselas reports on Iran responding.</desc>
   </programme>
-  <programme start="20270102050325 +0000" stop="20270102062444 +0000" channel="LN_8769310B-908B-4288-A631-742D5E88C492">
+  <programme start="20270102052634 +0000" stop="20270102064547 +0000" channel="LN_8769310B-908B-4288-A631-742D5E88C492">
     <title lang="en">MeidasTouch Responds to Major Breaking News</title>
-    <desc lang="en">Ben, Brett, and Jordy discuss Trump's holiday military escalation and Cuba tensions.</desc>
+    <desc lang="en">Ben and Brett analyze Trump's potential military escalation against Iran amid rising oil prices.</desc>
   </programme>
-  <programme start="20270102062444 +0000" stop="20270102064245 +0000" channel="LN_8769310B-908B-4288-A631-742D5E88C492">
-    <title lang="en">Trump Loses It as Dems Lawyer Up</title>
-    <desc lang="en">Scott MacFarlane discusses Democrats' legal strategy against Trump's ventures.</desc>
+  <programme start="20270102064547 +0000" stop="20270102070210 +0000" channel="LN_8769310B-908B-4288-A631-742D5E88C492">
+    <title lang="en">Trump Just Ordered It</title>
+    <desc lang="en">Ben Meiselas reports on Trump's order for U.S. military strikes against Iran.</desc>
   </programme>
-  <programme start="20270102064245 +0000" stop="20270102070335 +0000" channel="LN_8769310B-908B-4288-A631-742D5E88C492">
-    <title lang="en">Fox Panics on Air as Trump Destroys Himself</title>
-    <desc lang="en">MeidasTouch host Ben Meiselas breaks down Fox News hosts panicking on air.</desc>
+  <programme start="20270102070210 +0000" stop="20270102072119 +0000" channel="LN_8769310B-908B-4288-A631-742D5E88C492">
+    <title lang="en">Trump's 2027 Crashes on Day One</title>
+    <desc lang="en">MeidasTouch host Ben Meiselas reports on Donald Trump's 2027 getting off to an awful start.</desc>
   </programme>
-  <programme start="20270102070335 +0000" stop="20270102073541 +0000" channel="LN_8769310B-908B-4288-A631-742D5E88C492">
-    <title lang="en">Epstein Survivors Turn Tables on AG Blanche with Blockbuster Class Action Suit Filing</title>
-    <desc lang="en">Blanche will go down in the anals of law and history as the quintessential fight of good v evil.</desc>
+  <programme start="20270102072119 +0000" stop="20270102074147 +0000" channel="LN_8769310B-908B-4288-A631-742D5E88C492">
+    <title lang="en">Trump Snaps and Calls Ground Troops</title>
+    <desc lang="en">Ben Meiselas reports on Trump's New Year's snap, ground troop talk, and Iran strike rumors.</desc>
   </programme>
   <channel id="LN_E6E0B767-FA7D-4F9D-8D61-354F40951E4C">
     <display-name>The Bulwark</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/E6E0B767-FA7D-4F9D-8D61-354F40951E4C/3-1x1.png" />
   </channel>
-  <programme start="20270102034918 +0000" stop="20270102050418 +0000" channel="LN_E6E0B767-FA7D-4F9D-8D61-354F40951E4C">
-    <title lang="en">Lemon Live at 5: The Latest</title>
-    <desc lang="en">Don Lemon goes live at 5 with breaking news, sharp analysis, candid commentary, and timely conversations.</desc>
-  </programme>
   <programme start="20270102050418 +0000" stop="20270102055830 +0000" channel="LN_E6E0B767-FA7D-4F9D-8D61-354F40951E4C">
     <title lang="en">Former White House Lawyer SHREDS Trump's Case for War in Cuba (w/ Tess Bridgeman)</title>
     <desc lang="en">Sarah Longwell and Andrew Weissmann are joined by former National Security Council legal adviser Tess Bridgeman to examine the legal case for Trump's attack on Cuba, the laws it violates and what Congress can do to stop him.</desc>
@@ -887,6 +883,10 @@
   <programme start="20270102084249 +0000" stop="20270102094807 +0000" channel="LN_E6E0B767-FA7D-4F9D-8D61-354F40951E4C">
     <title lang="en">US allies turn on Trump as 11 GOP votes could remove him</title>
     <desc lang="en">David Pakman on US allies breaking with Trump at the UN over Cuba, the 11 Republican votes that could remove him, Cuba's threat of retaliation, Congressman-elect Richard Ojeda, and Trump dodging a JD Vance endorsement.</desc>
+  </programme>
+  <programme start="20270102094807 +0000" stop="20270102110422 +0000" channel="LN_E6E0B767-FA7D-4F9D-8D61-354F40951E4C">
+    <title lang="en">MAGA gives up on 2028 as Trump weakens</title>
+    <desc lang="en">David Pakman on Trump weighing new strikes on Iran, Nancy Mace and Marjorie Taylor Greene writing off 2028, Khanna and Beshear eyeing the race, an AI copy of David, and the podcast allies turning on Trump.</desc>
   </programme>
   <channel id="LN_7FB77F4A-D412-4C48-8F49-0D6D6D8F60FA">
     <display-name>CNN Originals</display-name>
@@ -940,10 +940,6 @@
     <display-name>Euronews English</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/8F2F78C5-E1C5-436F-B8AC-771C644B08C7/3-1x1.png" />
   </channel>
-  <programme start="20270102044200 +0000" stop="20270102051100 +0000" channel="LN_8F2F78C5-E1C5-436F-B8AC-771C644B08C7">
-    <title lang="en">News</title>
-    <desc lang="en">The leading news stories of the moment.</desc>
-  </programme>
   <programme start="20270102051100 +0000" stop="20270102053500 +0000" channel="LN_8F2F78C5-E1C5-436F-B8AC-771C644B08C7">
     <title lang="en">The Ring</title>
     <desc lang="en">Euronews' weekly show where Europe's most outspoken voices clash on the continent's biggest political debates.</desc>
@@ -959,6 +955,10 @@
   <programme start="20270102063900 +0000" stop="20270102065000 +0000" channel="LN_8F2F78C5-E1C5-436F-B8AC-771C644B08C7">
     <title lang="en">News</title>
     <desc lang="en">The leading news stories of the moment.</desc>
+  </programme>
+  <programme start="20270102065000 +0000" stop="20270102071200 +0000" channel="LN_8F2F78C5-E1C5-436F-B8AC-771C644B08C7">
+    <title lang="en">Made in europe</title>
+    <desc lang="en">'Made in Europe' asks if European firms still lead the world — going inside the factories to find out.</desc>
   </programme>
   <channel id="LN_D08B8566-8303-4C43-B854-782AF2D7EB8F">
     <display-name>Dateline 24/7</display-name>
@@ -1108,10 +1108,6 @@
     <display-name>Forensic Files</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/41830D3A-37B5-4C6C-B242-A08B82B441D9/3-1x1.png" />
   </channel>
-  <programme start="20270102044900 +0000" stop="20270102051400 +0000" channel="LN_41830D3A-37B5-4C6C-B242-A08B82B441D9">
-    <title lang="en">Forensic Files</title>
-    <desc lang="en">The only obvious clues to a dead man's identity are a Rolex watch and a tattoo.</desc>
-  </programme>
   <programme start="20270102051400 +0000" stop="20270102054100 +0000" channel="LN_41830D3A-37B5-4C6C-B242-A08B82B441D9">
     <title lang="en">Forensic Files</title>
     <desc lang="en">When a heart surgeon is found dead, investigators uncover his new wife's history of violence.</desc>
@@ -1127,6 +1123,10 @@
   <programme start="20270102063200 +0000" stop="20270102065900 +0000" channel="LN_41830D3A-37B5-4C6C-B242-A08B82B441D9">
     <title lang="en">Forensic Files</title>
     <desc lang="en">A tiny clue inside a suspect's watchband and a popular television show help solve a case.</desc>
+  </programme>
+  <programme start="20270102065900 +0000" stop="20270102072400 +0000" channel="LN_41830D3A-37B5-4C6C-B242-A08B82B441D9">
+    <title lang="en">Forensic Files</title>
+    <desc lang="en">Forensic technology helps to find a woman's body and determine who was responsible for her death.</desc>
   </programme>
   <channel id="LN_558211BE-E921-43BA-9C55-9DE79921BF9C">
     <display-name>FBI Files</display-name>
@@ -1204,10 +1204,6 @@
     <display-name>True Crime Now</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/105AF9C8-EDE4-4F5B-95E7-9DD5A17E261F/3-1x1.png" />
   </channel>
-  <programme start="20270102040724 +0000" stop="20270102050110 +0000" channel="LN_105AF9C8-EDE4-4F5B-95E7-9DD5A17E261F">
-    <title lang="en">Killer Mistake</title>
-    <desc lang="en">Pursue a troubled man who took advantage of a wife who was blinded by love.</desc>
-  </programme>
   <programme start="20270102050110 +0000" stop="20270102055735 +0000" channel="LN_105AF9C8-EDE4-4F5B-95E7-9DD5A17E261F">
     <title lang="en">Social Media Murders</title>
     <desc lang="en">Delve into a terrifying online world of misogyny and the viral murder it led to.</desc>
@@ -1223,6 +1219,10 @@
   <programme start="20270102074347 +0000" stop="20270102083529 +0000" channel="LN_105AF9C8-EDE4-4F5B-95E7-9DD5A17E261F">
     <title lang="en">#DEAD2ME</title>
     <desc lang="en">Grapple with a vile predator who targeted a young immigrant on a dating site.</desc>
+  </programme>
+  <programme start="20270102083529 +0000" stop="20270102092756 +0000" channel="LN_105AF9C8-EDE4-4F5B-95E7-9DD5A17E261F">
+    <title lang="en">#DEAD2ME</title>
+    <desc lang="en">Identify the terrifying red flags that a manipulative killer left behind online.</desc>
   </programme>
   <channel id="LN_70E6008B-8E98-4B80-8CE2-D721592DF1C1">
     <display-name>World's Most Evil Killers</display-name>
@@ -1276,10 +1276,6 @@
     <display-name>Kung Fu Movies</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/7DB404D9-5CF0-414C-9A60-A05839756563/3-1x1.png" />
   </channel>
-  <programme start="20270102032252 +0000" stop="20270102050154 +0000" channel="LN_7DB404D9-5CF0-414C-9A60-A05839756563">
-    <title lang="en">Dragon Fist</title>
-    <desc lang="en">Tong Huo-wan seeks redress from the man responsible for his master's death, but becomes entangled in a feud between a local clan and gangsters.</desc>
-  </programme>
   <programme start="20270102050154 +0000" stop="20270102070023 +0000" channel="LN_7DB404D9-5CF0-414C-9A60-A05839756563">
     <title lang="en">Black Fist</title>
     <desc lang="en">To make money, a Los Angeles street-fighter goes to work for gangsters.</desc>
@@ -1295,6 +1291,10 @@
   <programme start="20270102104926 +0000" stop="20270102124248 +0000" channel="LN_7DB404D9-5CF0-414C-9A60-A05839756563">
     <title lang="en">Kung fu From Beyond the Grave</title>
     <desc lang="en">The gates of hell open to let out the ghosts of the dead Chun Sing is visited by his deceased father, who tells the young man that his enemy is a priest who commands the dark forces of black magic. Luckily, Chun Sing gets help from a magic book, a group of friendly ghosts, and a house full of hookers.</desc>
+  </programme>
+  <programme start="20270102124248 +0000" stop="20270102143310 +0000" channel="LN_7DB404D9-5CF0-414C-9A60-A05839756563">
+    <title lang="en">Drunken Tai Chi</title>
+    <desc lang="en">A spoiled young man - on the run from a ruthless killer - hooks up with a puppeteer and his wife who are masters of the art of tai chi; the only style that can defeat the killer.</desc>
   </programme>
   <channel id="LN_E1323824-8949-45C5-B8B9-DF36E8B84232">
     <display-name>Urban Action Channel</display-name>
@@ -1372,10 +1372,6 @@
     <display-name>The Carol Burnett Show</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/E817E82A-A322-4FA4-8F55-0E17116F726B/3-1x1.png" />
   </channel>
-  <programme start="20270102035755 +0000" stop="20270102050202 +0000" channel="LN_E817E82A-A322-4FA4-8F55-0E17116F726B">
-    <title lang="en">The Best Of The Carol Burnett Show</title>
-    <desc lang="en">Guest stars Bing Crosby and Paul Lynde take a trip to Canoga Falls in tonight's "As The Stomach Turns."</desc>
-  </programme>
   <programme start="20270102050202 +0000" stop="20270102060727 +0000" channel="LN_E817E82A-A322-4FA4-8F55-0E17116F726B">
     <title lang="en">The Best Of The Carol Burnett Show</title>
     <desc lang="en">The season-ending "Family Show" features the best variety show ensemble on television.</desc>
@@ -1391,6 +1387,10 @@
   <programme start="20270102070652 +0000" stop="20270102081107 +0000" channel="LN_E817E82A-A322-4FA4-8F55-0E17116F726B">
     <title lang="en">The Best Of The Carol Burnett Show</title>
     <desc lang="en">George Gobel joins Carol in a "V.I.P." interview of a Duke and Duchess living in squalor in New York.</desc>
+  </programme>
+  <programme start="20270102081107 +0000" stop="20270102091207 +0000" channel="LN_E817E82A-A322-4FA4-8F55-0E17116F726B">
+    <title lang="en">The Best Of The Carol Burnett Show</title>
+    <desc lang="en">Steve Martin and Betty White catch a wave in the movie spoof "Beach Blanket Boo-Boo!".</desc>
   </programme>
   <channel id="LN_30A3BFFC-A9BE-44F0-9EF4-69B96AA51F43">
     <display-name>The Dick Van Dyke Show</display-name>
@@ -1444,10 +1444,6 @@
     <display-name>ALF</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/38D9E180-1A43-439F-800D-74268C5EC966/3-1x1.png" />
   </channel>
-  <programme start="20270102043447 +0000" stop="20270102050418 +0000" channel="LN_38D9E180-1A43-439F-800D-74268C5EC966">
-    <title lang="en">ALF On ALF: La Cucaracha</title>
-    <desc lang="en">An insect from Melmac has an unexpected reaction. With commentary by Co-Creator Tom Patchett and ALF.</desc>
-  </programme>
   <programme start="20270102050418 +0000" stop="20270102053343 +0000" channel="LN_38D9E180-1A43-439F-800D-74268C5EC966">
     <title lang="en">Stop in the Name of Love</title>
     <desc lang="en">Lynn breaks up with her boyfriend. ALF uses a self-help book of love to get the attention of a new guy.</desc>
@@ -1464,14 +1460,14 @@
     <title lang="en">Tonight, Tonight: Part 1</title>
     <desc lang="en">And heeeere's Alfie! ALF hosts The Tonight Show Starring Johnny Carson (1962) instead of Johnny Carson.</desc>
   </programme>
+  <programme start="20270102070116 +0000" stop="20270102073006 +0000" channel="LN_38D9E180-1A43-439F-800D-74268C5EC966">
+    <title lang="en">Tonight, Tonight: Part 2</title>
+    <desc lang="en">And heeeere's Alfie! ALF hosts The Tonight Show Starring Johnny Carson (1962) instead of Johnny Carson..</desc>
+  </programme>
   <channel id="LN_2C7D3071-F7F4-4039-8FAB-195FA86E22B5">
     <display-name>Three Stooges+</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/2C7D3071-F7F4-4039-8FAB-195FA86E22B5/3-1x1.png" />
   </channel>
-  <programme start="20270102045343 +0000" stop="20270102051345 +0000" channel="LN_2C7D3071-F7F4-4039-8FAB-195FA86E22B5">
-    <title lang="en">Flagpole Jitters</title>
-    <desc lang="en">The Stooges are taking care of their invalid friend Mary.</desc>
-  </programme>
   <programme start="20270102051345 +0000" stop="20270102053347 +0000" channel="LN_2C7D3071-F7F4-4039-8FAB-195FA86E22B5">
     <title lang="en">Vagabond Loafers</title>
     <desc lang="en">The Stooges are the "Day and Night" plumbers.</desc>
@@ -1487,6 +1483,10 @@
   <programme start="20270102061317 +0000" stop="20270102063412 +0000" channel="LN_2C7D3071-F7F4-4039-8FAB-195FA86E22B5">
     <title lang="en">Brideless Groom</title>
     <desc lang="en">Voice teacher Shemp must marry before six o'clock.</desc>
+  </programme>
+  <programme start="20270102063412 +0000" stop="20270102065411 +0000" channel="LN_2C7D3071-F7F4-4039-8FAB-195FA86E22B5">
+    <title lang="en">Scheming Schemers</title>
+    <desc lang="en">The Stooges are three incompetent plumbers.</desc>
   </programme>
   <channel id="LN_366A93FC-968E-4242-A28E-75B470E3195B">
     <display-name>Hot Ones</display-name>
@@ -1516,10 +1516,6 @@
     <display-name>America's Funniest Home Videos</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/6F98F890-E5E7-489B-BC79-10640D57AC11/3-1x1.png" />
   </channel>
-  <programme start="20270102041911 +0000" stop="20270102051057 +0000" channel="LN_6F98F890-E5E7-489B-BC79-10640D57AC11">
-    <title lang="en">America’s Funniest Home Videos</title>
-    <desc lang="en">AFHV celebrates holiday hilarity with falling Santas, light fails, and collapsing Christmas trees.</desc>
-  </programme>
   <programme start="20270102051057 +0000" stop="20270102060536 +0000" channel="LN_6F98F890-E5E7-489B-BC79-10640D57AC11">
     <title lang="en">America’s Funniest Home Videos</title>
     <desc lang="en">Highlights: Grumpy little dogs, practical jokes that backfire, and Tom plays "What's Makin' That Racket?"</desc>
@@ -1536,6 +1532,10 @@
     <title lang="en">America’s Funniest Home Videos</title>
     <desc lang="en">A fake dog causes a real scare; a seagull steals a hat; and a boy
 uses butter to slip out of an inner tube.</desc>
+  </programme>
+  <programme start="20270102075404 +0000" stop="20270102082202 +0000" channel="LN_6F98F890-E5E7-489B-BC79-10640D57AC11">
+    <title lang="en">America's Funniest Home Videos</title>
+    <desc lang="en">Bob Saget introduces America's Funniest Home Videos; penguins follow a light on a wall; dogs dance the conga.</desc>
   </programme>
   <channel id="LN_00C9AEC1-8DF8-4F80-88FD-19DF47C40D53">
     <display-name>Laff More</display-name>
@@ -1805,10 +1805,6 @@ uses butter to slip out of an inner tube.</desc>
     <display-name>ION Mystery</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/066D3CDB-3E22-41A6-B041-C7F85793BE7E/3-1x1.png" />
   </channel>
-  <programme start="20270102040200 +0000" stop="20270102050200 +0000" channel="LN_066D3CDB-3E22-41A6-B041-C7F85793BE7E">
-    <title lang="en">Criminal Minds</title>
-    <desc lang="en">Three bodies bitten by humans and animals are found in a shallow grave.</desc>
-  </programme>
   <programme start="20270102050200 +0000" stop="20270102060200 +0000" channel="LN_066D3CDB-3E22-41A6-B041-C7F85793BE7E">
     <title lang="en">Criminal Minds</title>
     <desc lang="en">Morgan's visit with a stabbing survivor leads to more questions about the case.</desc>
@@ -1824,6 +1820,10 @@ uses butter to slip out of an inner tube.</desc>
   <programme start="20270102080000 +0000" stop="20270102090000 +0000" channel="LN_066D3CDB-3E22-41A6-B041-C7F85793BE7E">
     <title lang="en">MacGyver</title>
     <desc lang="en">Mac and Jack attempt to rescue a billionaire's son after he is kidnapped by a former Navy SEAL.</desc>
+  </programme>
+  <programme start="20270102090000 +0000" stop="20270102100000 +0000" channel="LN_066D3CDB-3E22-41A6-B041-C7F85793BE7E">
+    <title lang="en">MacGyver</title>
+    <desc lang="en">While helping a friend in Puerto Rico, MacGyver is taken hostage in the bank his friend manages.</desc>
   </programme>
   <channel id="LN_070DBBBE-4502-42F7-AC75-7F6B08D83FA5">
     <display-name>ION Plus</display-name>
@@ -1877,10 +1877,6 @@ uses butter to slip out of an inner tube.</desc>
     <display-name>Hunter</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/A48FFE37-5FF8-486F-B048-D8793F969F26/3-1x1.png" />
   </channel>
-  <programme start="20270102040511 +0000" stop="20270102050408 +0000" channel="LN_A48FFE37-5FF8-486F-B048-D8793F969F26">
-    <title lang="en">Silver Bullet</title>
-    <desc lang="en">The only clue in a series of murders leads Hunter and McCall to suspect a colleague as the killer.</desc>
-  </programme>
   <programme start="20270102050408 +0000" stop="20270102060126 +0000" channel="LN_A48FFE37-5FF8-486F-B048-D8793F969F26">
     <title lang="en">Heir Of Neglect</title>
     <desc lang="en">The case of a teenager who mistakenly shot his parents during what he claimed was a home invasion.</desc>
@@ -1897,14 +1893,14 @@ uses butter to slip out of an inner tube.</desc>
     <title lang="en">Dead On Target, Part 2</title>
     <desc lang="en">Hunter and McCall investigate the suicide of Hunter's friend from the Vietnam War, uncovering an old betrayal.</desc>
   </programme>
+  <programme start="20270102085227 +0000" stop="20270102094953 +0000" channel="LN_A48FFE37-5FF8-486F-B048-D8793F969F26">
+    <title lang="en">Presumed Guilty</title>
+    <desc lang="en">Loyalties are tested when Hunter jeopardizes a case prosecuted by the Assistant DA, whom McCall loves.</desc>
+  </programme>
   <channel id="LN_720A158D-FCF3-4A78-B0C9-D65CB40FACE0">
     <display-name>The Bold and the Beautiful</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/720A158D-FCF3-4A78-B0C9-D65CB40FACE0/3-1x1.png" />
   </channel>
-  <programme start="20270102043906 +0000" stop="20270102050614 +0000" channel="LN_720A158D-FCF3-4A78-B0C9-D65CB40FACE0">
-    <title lang="en">The Bold And The Beautiful: Episode 62</title>
-    <desc lang="en">Donna tells Katie she feels trapped at home. Brooke tells Beth she finds Ridge fascinating.</desc>
-  </programme>
   <programme start="20270102050614 +0000" stop="20270102053312 +0000" channel="LN_720A158D-FCF3-4A78-B0C9-D65CB40FACE0">
     <title lang="en">The Bold And The Beautiful: Episode 63</title>
     <desc lang="en">Donna tells Katie about her plan to move out. Rocco tells Katie to tell the family for Donna’s sake.</desc>
@@ -1920,6 +1916,10 @@ uses butter to slip out of an inner tube.</desc>
   <programme start="20270102062717 +0000" stop="20270102065413 +0000" channel="LN_720A158D-FCF3-4A78-B0C9-D65CB40FACE0">
     <title lang="en">The Bold And The Beautiful: Episode 66</title>
     <desc lang="en">Stephanie asks Caroline to set Kristen up with eligible men. Ridge is upset that Thorne went behind his back.</desc>
+  </programme>
+  <programme start="20270102065413 +0000" stop="20270102072122 +0000" channel="LN_720A158D-FCF3-4A78-B0C9-D65CB40FACE0">
+    <title lang="en">The Bold And The Beautiful: Episode 67</title>
+    <desc lang="en">Bill wants Thorne to take over if he marries Caroline. Brooke and Caroline get to know each other.</desc>
   </programme>
   <channel id="LN_50B8EFBD-1F3B-426C-AB7E-4EA33B0A24F2">
     <display-name>Highway To Heaven</display-name>
@@ -1973,10 +1973,6 @@ uses butter to slip out of an inner tube.</desc>
     <display-name>Shockwave</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/0E92A400-3EE9-47D0-ABDB-0E07238B32EE/3-1x1.png" />
   </channel>
-  <programme start="20270102041027 +0000" stop="20270102050835 +0000" channel="LN_0E92A400-3EE9-47D0-ABDB-0E07238B32EE">
-    <title lang="en">World's Deadliest Weather</title>
-    <desc lang="en">Wildfires, raging rapids, and a mega typhoon trigger death-defying escapes!</desc>
-  </programme>
   <programme start="20270102050835 +0000" stop="20270102060436 +0000" channel="LN_0E92A400-3EE9-47D0-ABDB-0E07238B32EE">
     <title lang="en">World's Deadliest Weather</title>
     <desc lang="en">Fight an inferno of wildfire with a small and desperate village in Portugal.</desc>
@@ -1992,6 +1988,10 @@ uses butter to slip out of an inner tube.</desc>
   <programme start="20270102080832 +0000" stop="20270102090827 +0000" channel="LN_0E92A400-3EE9-47D0-ABDB-0E07238B32EE">
     <title lang="en">Facing Forces of Nature</title>
     <desc lang="en">Tornadoes: Can we use modern technology to predict the emergence and path of this violent force of nature?</desc>
+  </programme>
+  <programme start="20270102090827 +0000" stop="20270102100836 +0000" channel="LN_0E92A400-3EE9-47D0-ABDB-0E07238B32EE">
+    <title lang="en">Facing Forces of Nature</title>
+    <desc lang="en">Volcanoes: How successful can we be in the fight against this violent, destructive, elemental force of nature?</desc>
   </programme>
   <channel id="LN_11F7EC73-20B1-4BF8-BDB1-FAA2B48AC5DF">
     <display-name>Popular Science</display-name>
@@ -2117,10 +2117,6 @@ uses butter to slip out of an inner tube.</desc>
     <display-name>Telemundo Noticias Florida</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/BF6805ED-1E7C-4D7F-8380-A8FFBEE5C4DD/3-1x1.png" />
   </channel>
-  <programme start="20270102043500 +0000" stop="20270102050300 +0000" channel="LN_BF6805ED-1E7C-4D7F-8380-A8FFBEE5C4DD">
-    <title lang="en">Acceso Total Nacional</title>
-    <desc lang="en">Las noticias de última hora, temas locales, el tiempo en Florida!</desc>
-  </programme>
   <programme start="20270102050300 +0000" stop="20270102053500 +0000" channel="LN_BF6805ED-1E7C-4D7F-8380-A8FFBEE5C4DD">
     <title lang="en">12am: Noticiero Telemundo Orlando en la Noche</title>
     <desc lang="en">Las noticias de última hora, temas locales, el tiempo en Florida!</desc>
@@ -2135,6 +2131,10 @@ uses butter to slip out of an inner tube.</desc>
   </programme>
   <programme start="20270102064500 +0000" stop="20270102072000 +0000" channel="LN_BF6805ED-1E7C-4D7F-8380-A8FFBEE5C4DD">
     <title lang="en">1:30am: Noticiero Telemundo Orlando en la Noche</title>
+    <desc lang="en">Las noticias de última hora, temas locales, el tiempo en Florida!</desc>
+  </programme>
+  <programme start="20270102072000 +0000" stop="20270102075500 +0000" channel="LN_BF6805ED-1E7C-4D7F-8380-A8FFBEE5C4DD">
+    <title lang="en">2:30am: Noticiero Telemundo Miami en la Noche</title>
     <desc lang="en">Las noticias de última hora, temas locales, el tiempo en Florida!</desc>
   </programme>
   <channel id="LN_1C5A65F4-B701-4A75-A353-80CA1004D222">
@@ -2189,10 +2189,6 @@ uses butter to slip out of an inner tube.</desc>
     <display-name>Telemundo Noticias Noreste</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/6FC1200A-60DC-4584-854A-B9FA15BA06F2/3-1x1.png" />
   </channel>
-  <programme start="20270102043500 +0000" stop="20270102050300 +0000" channel="LN_6FC1200A-60DC-4584-854A-B9FA15BA06F2">
-    <title lang="en">Acceso Total Nacional</title>
-    <desc lang="en">Las noticias de última hora, temas locales, el tiempo en el Noreste.</desc>
-  </programme>
   <programme start="20270102050300 +0000" stop="20270102053200 +0000" channel="LN_6FC1200A-60DC-4584-854A-B9FA15BA06F2">
     <title lang="en">12AM: Noticiero Telemundo Filadelfia en la Noche</title>
     <desc lang="en">Las noticias de última hora, temas locales, el tiempo en el Noreste.</desc>
@@ -2207,6 +2203,10 @@ uses butter to slip out of an inner tube.</desc>
   </programme>
   <programme start="20270102064000 +0000" stop="20270102071500 +0000" channel="LN_6FC1200A-60DC-4584-854A-B9FA15BA06F2">
     <title lang="en">1:30AM: Noticiero Telemundo Nueva York en la Noche</title>
+    <desc lang="en">Las noticias de última hora, temas locales, el tiempo en el Noreste.</desc>
+  </programme>
+  <programme start="20270102071500 +0000" stop="20270102074500 +0000" channel="LN_6FC1200A-60DC-4584-854A-B9FA15BA06F2">
+    <title lang="en">Acceso Total Nacional</title>
     <desc lang="en">Las noticias de última hora, temas locales, el tiempo en el Noreste.</desc>
   </programme>
   <channel id="LN_446FABE6-D80D-406D-9254-99DCBF06DE3D">
@@ -2453,10 +2453,6 @@ uses butter to slip out of an inner tube.</desc>
     <display-name>Bounce XL</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/E8D95774-6E12-47D2-9FDF-DBE1D1652D26/3-1x1.png" />
   </channel>
-  <programme start="20270102031500 +0000" stop="20270102051500 +0000" channel="LN_E8D95774-6E12-47D2-9FDF-DBE1D1652D26">
-    <title lang="en">Blood and Bone</title>
-    <desc lang="en">Stream the best in Black television, including original programming, reality TV, scripted sitcoms, dramas and more on Bounce XL.</desc>
-  </programme>
   <programme start="20270102051500 +0000" stop="20270102071500 +0000" channel="LN_E8D95774-6E12-47D2-9FDF-DBE1D1652D26">
     <title lang="en">As Good as Dead</title>
     <desc lang="en">A man with a mysterious past struggles to clear his name while trying to save a troubled teen.</desc>
@@ -2472,6 +2468,10 @@ uses butter to slip out of an inner tube.</desc>
   <programme start="20270102094500 +0000" stop="20270102100000 +0000" channel="LN_E8D95774-6E12-47D2-9FDF-DBE1D1652D26">
     <title lang="en">Beyond the Curve With Sanya Richards-Ross</title>
     <desc lang="en">Olympic sprinter Melissa Jefferson-Wooden joins Sanya Richards-Ross to discuss her formula for becoming the fastest woman in the world and the passions that drive her beyond the track. Plus, media mogul Kandi Burruss opens up about her pivot away from reality television, life after divorce and how her work on Broadway is helping pave the way for the next generation of creatives.</desc>
+  </programme>
+  <programme start="20270102100000 +0000" stop="20270102103000 +0000" channel="LN_E8D95774-6E12-47D2-9FDF-DBE1D1652D26">
+    <title lang="en">Family Feud Favorites</title>
+    <desc lang="en">"Family Feud" has seen some crazy moments over the years, so buckle up as we revisit fan favorites.</desc>
   </programme>
   <channel id="LN_0FC89598-DE79-4E78-8FE8-C1AF33EBC428">
     <display-name>The Pet Collective</display-name>
@@ -2645,10 +2645,6 @@ uses butter to slip out of an inner tube.</desc>
     <display-name>Elevation Church Network</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/EE1BDF9D-693D-44CC-98E4-4C922FE0618B/3-1x1.png" />
   </channel>
-  <programme start="20270102045050 +0000" stop="20270102050954 +0000" channel="LN_EE1BDF9D-693D-44CC-98E4-4C922FE0618B">
-    <title lang="en">SO BE IT Episode 4</title>
-    <desc lang="en">Official live videos from the album SO BE IT by Elevation Worship.</desc>
-  </programme>
   <programme start="20270102050954 +0000" stop="20270102062339 +0000" channel="LN_EE1BDF9D-693D-44CC-98E4-4C922FE0618B">
     <title lang="en">It's The Motion That Matters</title>
     <desc lang="en">Pastor Steven Furtick teaches that faith is action, even when transition brings doubt and uncertainty.</desc>
@@ -2664,6 +2660,10 @@ uses butter to slip out of an inner tube.</desc>
   <programme start="20270102081422 +0000" stop="20270102090937 +0000" channel="LN_EE1BDF9D-693D-44CC-98E4-4C922FE0618B">
     <title lang="en">The Power Of A Place</title>
     <desc lang="en">The right place has the power to help us thrive and grow. Jonathan Josephs shows us how God uses our environment to fulfill His great purpose in “The Power Of A Place.”</desc>
+  </programme>
+  <programme start="20270102090937 +0000" stop="20270102100455 +0000" channel="LN_EE1BDF9D-693D-44CC-98E4-4C922FE0618B">
+    <title lang="en">Arresting Anxiousness</title>
+    <desc lang="en">Has anxiety been stealing your peace? Learn how to adjust the influence your circumstances have on your mindset and invite God’s presence in with your praise.</desc>
   </programme>
   <channel id="LN_EF37B5DC-D83E-4E11-BD19-6018F6C92938">
     <display-name>Deal or No Deal</display-name>
@@ -2861,10 +2861,6 @@ uses butter to slip out of an inner tube.</desc>
     <display-name>Haunt TV</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/E856E29A-0D9D-4250-B163-CCCCEE58E228/3-1x1.png" />
   </channel>
-  <programme start="20270102042425 +0000" stop="20270102051359 +0000" channel="LN_E856E29A-0D9D-4250-B163-CCCCEE58E228">
-    <title lang="en">Alien Files Reopened</title>
-    <desc lang="en">Spy repeat visitors that may have been aliens watching Navy training exercises.</desc>
-  </programme>
   <programme start="20270102051359 +0000" stop="20270102054021 +0000" channel="LN_E856E29A-0D9D-4250-B163-CCCCEE58E228">
     <title lang="en">World's Most Unexplained</title>
     <desc lang="en">Since the 1950’s multiple air disasters have had one thing in common, the flight number 191.</desc>
@@ -2880,6 +2876,10 @@ uses butter to slip out of an inner tube.</desc>
   <programme start="20270102070222 +0000" stop="20270102075901 +0000" channel="LN_E856E29A-0D9D-4250-B163-CCCCEE58E228">
     <title lang="en">Mission Unexplained</title>
     <desc lang="en">Chase a hovering UFO, a wailing apparition, and lost souls in a torture house.</desc>
+  </programme>
+  <programme start="20270102075901 +0000" stop="20270102085541 +0000" channel="LN_E856E29A-0D9D-4250-B163-CCCCEE58E228">
+    <title lang="en">Mission Unexplained</title>
+    <desc lang="en">Get spooked by ghostly spies, a creepy seance, and macabre events at an outpost.</desc>
   </programme>
   <channel id="LN_746F014B-ACE1-4DE4-B494-BFAE6DE92608">
     <display-name>Horror Plus</display-name>
@@ -2957,10 +2957,6 @@ uses butter to slip out of an inner tube.</desc>
     <display-name>PBS Food</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/64794595-37F9-4BC8-AA16-3C4F66E6E365/3-1x1.png" />
   </channel>
-  <programme start="20270102043331 +0000" stop="20270102050225 +0000" channel="LN_64794595-37F9-4BC8-AA16-3C4F66E6E365">
-    <title lang="en">Essential Pépin</title>
-    <desc lang="en">Jacques showcases soups from his childhood, a French classic and more!</desc>
-  </programme>
   <programme start="20270102050225 +0000" stop="20270102053119 +0000" channel="LN_64794595-37F9-4BC8-AA16-3C4F66E6E365">
     <title lang="en">Essential Pépin</title>
     <desc lang="en">Jacques demonstrates a simple way to bone out a chicken and more--with his family’s help.</desc>
@@ -2976,6 +2972,10 @@ uses butter to slip out of an inner tube.</desc>
   <programme start="20270102062843 +0000" stop="20270102065728 +0000" channel="LN_64794595-37F9-4BC8-AA16-3C4F66E6E365">
     <title lang="en">Jacques Pépin: Fast Food My Way</title>
     <desc lang="en">Pumpkin Gratin; Tomato Surprise; Grilled Striped Bass with Romesco Sauce.</desc>
+  </programme>
+  <programme start="20270102065728 +0000" stop="20270102072615 +0000" channel="LN_64794595-37F9-4BC8-AA16-3C4F66E6E365">
+    <title lang="en">Jacques Pépin: Fast Food My Way</title>
+    <desc lang="en">Asparagus Fans with Mustard Sauce; Scallops Grenobloise with Potato Gratin; Jam Tartines.</desc>
   </programme>
   <channel id="LN_6BA20EC9-8180-40F7-93B4-8B155693990D">
     <display-name>Tastemade</display-name>
@@ -3053,10 +3053,6 @@ uses butter to slip out of an inner tube.</desc>
     <display-name>Homeful</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/D5C1BF5E-4AA7-46FE-AB62-1F04C5607C51/3-1x1.png" />
   </channel>
-  <programme start="20270102040729 +0000" stop="20270102050239 +0000" channel="LN_D5C1BF5E-4AA7-46FE-AB62-1F04C5607C51">
-    <title lang="en">Holmes Inspection</title>
-    <desc lang="en">Encounter a home reno that hides a worrisome secret under its pretty exterior.</desc>
-  </programme>
   <programme start="20270102050239 +0000" stop="20270102055749 +0000" channel="LN_D5C1BF5E-4AA7-46FE-AB62-1F04C5607C51">
     <title lang="en">Holmes Inspection</title>
     <desc lang="en">Dig up fixes to home-inspection misses that buoy a dog-loving couple’s spirits.</desc>
@@ -3072,6 +3068,10 @@ uses butter to slip out of an inner tube.</desc>
   <programme start="20270102074755 +0000" stop="20270102084203 +0000" channel="LN_D5C1BF5E-4AA7-46FE-AB62-1F04C5607C51">
     <title lang="en">Mike's Ultimate Garage</title>
     <desc lang="en">Race to finish the exterior with Mike Jr. before the first snow of the season.</desc>
+  </programme>
+  <programme start="20270102084203 +0000" stop="20270102093612 +0000" channel="LN_D5C1BF5E-4AA7-46FE-AB62-1F04C5607C51">
+    <title lang="en">Mike's Ultimate Garage</title>
+    <desc lang="en">Juggle tensions and final tweaks as Mike’s dream space finally comes to life.</desc>
   </programme>
   <channel id="LN_65A8075F-6E33-489C-9EA5-BC969730DF27">
     <display-name>Tastemade Home</display-name>
@@ -3125,10 +3125,6 @@ uses butter to slip out of an inner tube.</desc>
     <display-name>How To</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/0533EDE3-0FB3-444E-8AEB-D7307D4EB5FA/3-1x1.png" />
   </channel>
-  <programme start="20270102043816 +0000" stop="20270102050324 +0000" channel="LN_0533EDE3-0FB3-444E-8AEB-D7307D4EB5FA">
-    <title lang="en">How It's Made</title>
-    <desc lang="en">Explore the manufacturing of car tires, silk fabric and scuba tanks.</desc>
-  </programme>
   <programme start="20270102050324 +0000" stop="20270102052832 +0000" channel="LN_0533EDE3-0FB3-444E-8AEB-D7307D4EB5FA">
     <title lang="en">How It's Made</title>
     <desc lang="en">Discover how electric stand-up vehicles and forged door handles are made.</desc>
@@ -3144,6 +3140,10 @@ uses butter to slip out of an inner tube.</desc>
   <programme start="20270102061849 +0000" stop="20270102064407 +0000" channel="LN_0533EDE3-0FB3-444E-8AEB-D7307D4EB5FA">
     <title lang="en">How It's Made</title>
     <desc lang="en">Discover the construction behind blast doors and see how lipstick is made.</desc>
+  </programme>
+  <programme start="20270102064407 +0000" stop="20270102070926 +0000" channel="LN_0533EDE3-0FB3-444E-8AEB-D7307D4EB5FA">
+    <title lang="en">How It's Made</title>
+    <desc lang="en">Discover how carbon fiber is produced and how antique frames are restored.</desc>
   </programme>
   <channel id="LN_6F6D2695-08CA-4C24-880D-6DE8546A4037">
     <display-name>Health Hero Network</display-name>
@@ -3415,10 +3415,6 @@ GUESTS: Zach Keenbaum (Team Winchester) Desi Edmunds (Team Winchester) Kayla Wil
     <display-name>Skull Bound TV</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/C34083CA-9A5E-4ED4-AB94-61145D1E3496/3-1x1.png" />
   </channel>
-  <programme start="20270102044250 +0000" stop="20270102050916 +0000" channel="LN_C34083CA-9A5E-4ED4-AB94-61145D1E3496">
-    <title lang="en">Benghazi Hero's First Elk Hunt</title>
-    <desc lang="en">Join host and skull artist Jana Waller as she takes viewers on hunting and fishing adventures across the globe, featuring breathtaking scenery and incredible wildlife.</desc>
-  </programme>
   <programme start="20270102050916 +0000" stop="20270102052625 +0000" channel="LN_C34083CA-9A5E-4ED4-AB94-61145D1E3496">
     <title lang="en">IDAHO SPRING BEAR II</title>
     <desc lang="en">After a great night in the Idaho Forest watching multiple bears, Jana and John's hunt would only get better. They were about to experience  special night that they will cherish forever!</desc>
@@ -3435,14 +3431,14 @@ GUESTS: Zach Keenbaum (Team Winchester) Desi Edmunds (Team Winchester) Kayla Wil
     <title lang="en">TEXAS TRIFECTA I</title>
     <desc lang="en">Jana and President of CarbonTV Jules McQueen head down to Texas for a fun filled few days chasing big Whitetail, Coyotes, and Javelina with Blake Barnett Host of Trailing The Hunter's Moon. This action packed 2 part series will put a smile on your face!</desc>
   </programme>
+  <programme start="20270102063417 +0000" stop="20270102065744 +0000" channel="LN_C34083CA-9A5E-4ED4-AB94-61145D1E3496">
+    <title lang="en">Kansas Muzzleloader Whitetails</title>
+    <desc lang="en">Join host and skull artist Jana Waller as she takes viewers on hunting and fishing adventures across the globe, featuring breathtaking scenery and incredible wildlife.</desc>
+  </programme>
   <channel id="LN_300BF733-923B-4966-9678-9C4FBDEEF75A">
     <display-name>Game &amp; Fish TV</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/300BF733-923B-4966-9678-9C4FBDEEF75A/3-1x1.png" />
   </channel>
-  <programme start="20270102043335 +0000" stop="20270102050448 +0000" channel="LN_300BF733-923B-4966-9678-9C4FBDEEF75A">
-    <title lang="en">Fishing The Wild with Mike Robinson</title>
-    <desc lang="en">Joe and Nick brave Arctic seas for Atlantic halibut. Mike breaks down 180lb halibut and cooks a Thor's Hammer</desc>
-  </programme>
   <programme start="20270102050448 +0000" stop="20270102053458 +0000" channel="LN_300BF733-923B-4966-9678-9C4FBDEEF75A">
     <title lang="en">Renovation Hunters</title>
     <desc lang="en">The RH crew heads to Ivanhoe, NC where they must deal with rain, humidity, Hal's absence while starting demo.</desc>
@@ -3458,6 +3454,10 @@ GUESTS: Zach Keenbaum (Team Winchester) Desi Edmunds (Team Winchester) Kayla Wil
   <programme start="20270102063621 +0000" stop="20270102070732 +0000" channel="LN_300BF733-923B-4966-9678-9C4FBDEEF75A">
     <title lang="en">The Fishmonger</title>
     <desc lang="en">Tommy Gomes is coast-to-coast on a mission to find the freshest sustainably harvested seafood around.</desc>
+  </programme>
+  <programme start="20270102070732 +0000" stop="20270102073844 +0000" channel="LN_300BF733-923B-4966-9678-9C4FBDEEF75A">
+    <title lang="en">Gale Force Twins</title>
+    <desc lang="en">Identical twins Amanda and Emily Gale go after big mahi and free dive for lobster in the Florida Keys.</desc>
   </programme>
   <channel id="LN_CB357275-A738-4087-9127-2125EB1EDF22">
     <display-name>Hell's Kitchen</display-name>
@@ -3583,10 +3583,6 @@ GUESTS: Zach Keenbaum (Team Winchester) Desi Edmunds (Team Winchester) Kayla Wil
     <display-name>Cheaters</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/8CA5ED50-CF2B-4519-AAA0-51F645BADE10/3-1x1.png" />
   </channel>
-  <programme start="20270102043900 +0000" stop="20270102050400 +0000" channel="LN_8CA5ED50-CF2B-4519-AAA0-51F645BADE10">
-    <title lang="en">Cheaters</title>
-    <desc lang="en">Aramis speculates his fiancée is being unfaithful.</desc>
-  </programme>
   <programme start="20270102050400 +0000" stop="20270102053100 +0000" channel="LN_8CA5ED50-CF2B-4519-AAA0-51F645BADE10">
     <title lang="en">Cheaters</title>
     <desc lang="en">Brent is nurturing the needs of another woman.</desc>
@@ -3602,6 +3598,10 @@ GUESTS: Zach Keenbaum (Team Winchester) Desi Edmunds (Team Winchester) Kayla Wil
   <programme start="20270102061700 +0000" stop="20270102064500 +0000" channel="LN_8CA5ED50-CF2B-4519-AAA0-51F645BADE10">
     <title lang="en">Cheaters</title>
     <desc lang="en">Jerry's live-in girlfriend heads to the cheating side of town.</desc>
+  </programme>
+  <programme start="20270102064500 +0000" stop="20270102070600 +0000" channel="LN_8CA5ED50-CF2B-4519-AAA0-51F645BADE10">
+    <title lang="en">Cheaters</title>
+    <desc lang="en">Jerry suspects his girlfriend is being unfaithful; Marcella's boyfriend betrays her trust.</desc>
   </programme>
   <channel id="LN_AADDE699-44F6-46BF-B85C-6B11A16FCF10">
     <display-name>The Best of Dr. Phil</display-name>
@@ -3655,10 +3655,6 @@ GUESTS: Zach Keenbaum (Team Winchester) Desi Edmunds (Team Winchester) Kayla Wil
     <display-name>Operation Repo</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/A25213BD-1D57-42BD-9EEE-FAB4BB048E4C/3-1x1.png" />
   </channel>
-  <programme start="20270102042929 +0000" stop="20270102050354 +0000" channel="LN_A25213BD-1D57-42BD-9EEE-FAB4BB048E4C">
-    <title lang="en">Operation Repo</title>
-    <desc lang="en">Lou and his cousin Rob face trouble on the job.</desc>
-  </programme>
   <programme start="20270102050354 +0000" stop="20270102053818 +0000" channel="LN_A25213BD-1D57-42BD-9EEE-FAB4BB048E4C">
     <title lang="en">Operation Repo</title>
     <desc lang="en">After Froy bails him out from a Tijuana prison, Matt is on the warpath, and somebody needs to pay.</desc>
@@ -3674,6 +3670,10 @@ GUESTS: Zach Keenbaum (Team Winchester) Desi Edmunds (Team Winchester) Kayla Wil
   <programme start="20270102064707 +0000" stop="20270102072131 +0000" channel="LN_A25213BD-1D57-42BD-9EEE-FAB4BB048E4C">
     <title lang="en">Operation Repo</title>
     <desc lang="en">Lou faces the toughest loss of his career.</desc>
+  </programme>
+  <programme start="20270102072131 +0000" stop="20270102075555 +0000" channel="LN_A25213BD-1D57-42BD-9EEE-FAB4BB048E4C">
+    <title lang="en">Operation Repo</title>
+    <desc lang="en">The destruction of the repo team's truck has left the future of the company in the balance.</desc>
   </programme>
   <channel id="LN_3E365F9C-E1F6-434F-9C51-0F331DCCBC2C">
     <display-name>NatureStream.TV</display-name>
@@ -3837,10 +3837,6 @@ Relaxation, background ambience, or mindful viewing</desc>
     <display-name>Real Madrid TV</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/122DB51B-5AAB-4ED4-A961-6C531C82504E/3-1x1.png" />
   </channel>
-  <programme start="20270102050000 +0000" stop="20270102051500 +0000" channel="LN_122DB51B-5AAB-4ED4-A961-6C531C82504E">
-    <title lang="en">Real Madrid News</title>
-    <desc lang="en">Broadcast around the world with the latest updates from the world's biggest football club.</desc>
-  </programme>
   <programme start="20270102051500 +0000" stop="20270102070000 +0000" channel="LN_122DB51B-5AAB-4ED4-A961-6C531C82504E">
     <title lang="en">Liga 26/27: Valencia vs Real Madrid</title>
     <desc lang="en">Matchday 12 of Liga; Real Madrid face Valencia at the Mestalla Stadium.</desc>
@@ -3856,6 +3852,10 @@ Relaxation, background ambience, or mindful viewing</desc>
   <programme start="20270102083000 +0000" stop="20270102090000 +0000" channel="LN_122DB51B-5AAB-4ED4-A961-6C531C82504E">
     <title lang="en">The Match Preview</title>
     <desc lang="en">A full match preview with expert analysis and exclusive interviews from Real Madrid's top stars.</desc>
+  </programme>
+  <programme start="20270102090000 +0000" stop="20270102111500 +0000" channel="LN_122DB51B-5AAB-4ED4-A961-6C531C82504E">
+    <title lang="en">Real Madrid City</title>
+    <desc lang="en">Featuring a full preview of Real Madrid's first team activities ahead of each match in all competitions.</desc>
   </programme>
   <channel id="LN_6F14011F-0ECA-4FB0-848D-A367216723C6">
     <display-name>HBCU Go!</display-name>
@@ -3967,12 +3967,6 @@ Part of the Locked On Podcast Network.</desc>
     <display-name>Locked On Sports Today</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/4CE5A5DE-CDEC-460A-B520-C37E1ABB1813/3-1x1.png" />
   </channel>
-  <programme start="20270102042800 +0000" stop="20270102050200 +0000" channel="LN_4CE5A5DE-CDEC-460A-B520-C37E1ABB1813">
-    <title lang="en">NFL Six Pack</title>
-    <desc lang="en">Hosted by Matt Williamson (former NFL and college scout) along with Brian Peacock (radio reporter and football analyst), the NFL Six Pack is a daily NFL podcast bringing you news, analysis, trades, rumors, fantasy advice, and interviews with fantastic guests.
-
-Part of the Locked On Podcast Network.</desc>
-  </programme>
   <programme start="20270102050200 +0000" stop="20270102053600 +0000" channel="LN_4CE5A5DE-CDEC-460A-B520-C37E1ABB1813">
     <title lang="en">Locked On NFL</title>
     <desc lang="en">Your daily NFL podcast giving you all the football news, updates, rumors, and analysis in 30 minutes from the local experts of the Locked On Podcast Network.</desc>
@@ -3990,6 +3984,12 @@ Part of the Locked On Podcast Network.</desc>
   <programme start="20270102064400 +0000" stop="20270102071800 +0000" channel="LN_4CE5A5DE-CDEC-460A-B520-C37E1ABB1813">
     <title lang="en">Locked On Big 10</title>
     <desc lang="en">The Locked On Big 10 podcast is your premier destination for daily content focused on one of the deepest, most prestigious conferences in all of the country. Host Craig Shemon takes you all around the conference: the biggest games, stories, and athletes in an authentic, personable manner that will make you a part of the Big 10 community. Hear from some of the conference's biggest experts and insiders that know your school inside and out. 
+
+Part of the Locked On Podcast Network.</desc>
+  </programme>
+  <programme start="20270102071800 +0000" stop="20270102075200 +0000" channel="LN_4CE5A5DE-CDEC-460A-B520-C37E1ABB1813">
+    <title lang="en">Locked On ACC</title>
+    <desc lang="en">Candace Cooper &amp; Kenton Gibbs bring you Locked On ACC to talk all things Atlantic Coast Conference! Whether you're in Chapel Hill, Durham, Coral Gables, or anywhere in between, we'll take a different look at ACC sports, without the screaming or hot takes.
 
 Part of the Locked On Podcast Network.</desc>
   </programme>
@@ -4023,10 +4023,6 @@ Part of the Locked On Podcast Network.</desc>
     <display-name>Locked On SEC</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/AF8A0869-F746-4CC3-8254-CD48E24F4F70/3-1x1.png" />
   </channel>
-  <programme start="20270102043800 +0000" stop="20270102051200 +0000" channel="LN_AF8A0869-F746-4CC3-8254-CD48E24F4F70">
-    <title lang="en">Locked On Gators</title>
-    <desc lang="en">Locked On Gators podcast is the daily podcast that keeps you ahead of the games and the first to know the latest news, analysis, and sports info for the Florida Gators. Hosted by Brandon Olsen from Whole Nine Sports, the Locked On Gators podcast provides your daily Florida Gators fix with expert opinions, film reviews, interviews, recaps, local analysis, and coverage of all things Gators.</desc>
-  </programme>
   <programme start="20270102051200 +0000" stop="20270102054600 +0000" channel="LN_AF8A0869-F746-4CC3-8254-CD48E24F4F70">
     <title lang="en">Locked On Mizzou</title>
     <desc lang="en">Locked On Mizzou podcast is the daily podcast that keeps you ahead of the games and the first to know the latest news, analysis, and insider info for the Missouri Tigers. Hosted by John Miller, the Locked On Mizzou podcast provides your daily Missouri Tigers fix with expert opinions, film reviews, interviews, recaps, local analysis, and coverage of all things Mizzou.</desc>
@@ -4043,14 +4039,14 @@ Part of the Locked On Podcast Network.</desc>
     <title lang="en">Locked On Longhorns</title>
     <desc lang="en">Locked On Longhorns podcast is the daily podcast that keeps you ahead of the games and the first to know the latest news, analysis, and insider info for the University of Texas Longhorns. Hosted by Brad Kellner, the Locked On Longhorns podcast provides your daily Texas Longhorns fix by going deep with expert opinions, film reviews, interviews, recaps, local analysis, and coverage of all things Texas athletics.</desc>
   </programme>
+  <programme start="20270102072800 +0000" stop="20270102080200 +0000" channel="LN_AF8A0869-F746-4CC3-8254-CD48E24F4F70">
+    <title lang="en">Locked On Kentucky</title>
+    <desc lang="en">Locked On Kentucky podcast is the daily podcast that keeps you ahead of the games and the first to know the latest news, analysis, and insider info for the University of Kentucky Wildcats. Hosted by Lance Dawe of Sports Illustrated, the Locked On Kentucky podcast provides your daily Wildcats fix with expert opinions, film reviews, interviews, recaps, local analysis, and coverage of all things ‘Cats.</desc>
+  </programme>
   <channel id="LN_0809C39C-DE1C-464C-ACA0-87DF90E1DD17">
     <display-name>Locked On MLB</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/0809C39C-DE1C-464C-ACA0-87DF90E1DD17/3-1x1.png" />
   </channel>
-  <programme start="20270102050000 +0000" stop="20270102051200 +0000" channel="LN_0809C39C-DE1C-464C-ACA0-87DF90E1DD17">
-    <title lang="en">REACTION: Milwaukee Brewers FIRST World Series Title</title>
-    <desc lang="en">The World Series Champion Milwaukee Brewers had quite a run as Locked On Brewers host Chuck Freimuind described in detail from his first-hand account.</desc>
-  </programme>
   <programme start="20270102051200 +0000" stop="20270102054600 +0000" channel="LN_0809C39C-DE1C-464C-ACA0-87DF90E1DD17">
     <title lang="en">Locked On MLB</title>
     <desc lang="en">Locked On MLB is your daily podcast on the MLB, hosted by comedian, TV producer and creator of the Sully Baseball Podcast Paul Francis Sullivan. Sullyt brings humor and passion to Locked On MLB, talking about each team, every pennant race and anything else that might be in the news.
@@ -4072,6 +4068,10 @@ Part of the Locked On Podcast Network</desc>
     <desc lang="en">Locked On Fantasy Baseball is fantasy baseball done right. Every day, lifelong friends and fantasy baseball experts Dominick Martino and Matthew Ahne bring an exciting, informative take on the game they both love. Follow their championship-winning techniques and dominate your league today.
 
 Part of the Locked On Podcast Network</desc>
+  </programme>
+  <programme start="20270102072800 +0000" stop="20270102080200 +0000" channel="LN_0809C39C-DE1C-464C-ACA0-87DF90E1DD17">
+    <title lang="en">Back to the Bullpen MLB</title>
+    <desc lang="en">Former Yankees, Red Sox, Braves, and Reds pitcher Mike Stanton joins Brett Chancey for daily insight on MLB</desc>
   </programme>
   <channel id="LN_7382296F-97F6-4450-B77B-8FE331FC04F6">
     <display-name>Tennis Channel 2</display-name>
@@ -4389,10 +4389,6 @@ Part of the Locked On Podcast Network</desc>
     <display-name>Shooting Sports Life</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/DAF8DC73-29E5-458C-87E1-8421786CBFD9/3-1x1.png" />
   </channel>
-  <programme start="20270102044447 +0000" stop="20270102051051 +0000" channel="LN_DAF8DC73-29E5-458C-87E1-8421786CBFD9">
-    <title lang="en">Gun Talk TV - AR-15 Mastery Training - S1E1</title>
-    <desc lang="en">Expert AR-15 training in South Louisiana. Learn safety, fundamentals, rifle setup, malfunction drills, transitions, slings, and close-range home defense with top instructors.</desc>
-  </programme>
   <programme start="20270102051051 +0000" stop="20270102053712 +0000" channel="LN_DAF8DC73-29E5-458C-87E1-8421786CBFD9">
     <title lang="en">Gun Talk TV - Texas Washout - S4E8</title>
     <desc lang="en">Coyotes &amp; bobcats hide in storms – so we go full thermal &amp; night-vision hog hunting in Texas!</desc>
@@ -4408,6 +4404,10 @@ Part of the Locked On Podcast Network</desc>
   <programme start="20270102065032 +0000" stop="20270102074011 +0000" channel="LN_DAF8DC73-29E5-458C-87E1-8421786CBFD9">
     <title lang="en">Gun Talk Hunt - Elk Parm &amp; Moose Calabacitas — Wild Game Cooking - S6E7</title>
     <desc lang="en">Todd Bonura and Mia Anstine join Gun Talk Hunt to cook elk parmesan and moose calabacitas, share big-game caliber tips, and tell the stories behind the meat on the table.</desc>
+  </programme>
+  <programme start="20270102074011 +0000" stop="20270102084018 +0000" channel="LN_DAF8DC73-29E5-458C-87E1-8421786CBFD9">
+    <title lang="en">Gun Talk Hunt - Venison Processing Tips &amp; Fried Backstrap Recipe - S6E6</title>
+    <desc lang="en">Dustin Strickland of Strick’s Specialty Meats joins Gun Talk Hunt to cook fried venison backstrap and deer burgers while breaking down processing tips from field to freezer.</desc>
   </programme>
   <channel id="LN_360B19CE-77A9-4F97-9D8C-0F71349CD5E6">
     <display-name>Antiques Road Trip</display-name>
@@ -4557,10 +4557,6 @@ Part of the Locked On Podcast Network</desc>
     <display-name>Old West TV</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/233F339E-2A7B-4F3B-8087-FE1D4EC8DC06/3-1x1.png" />
   </channel>
-  <programme start="20270102032910 +0000" stop="20270102050605 +0000" channel="LN_233F339E-2A7B-4F3B-8087-FE1D4EC8DC06">
-    <title lang="en">Born to the Saddle 1951</title>
-    <desc lang="en">When a young man agrees to race a wonderful quarter horse, a crooked, wife abusing, gambler has plans to sabotage the contest.</desc>
-  </programme>
   <programme start="20270102050605 +0000" stop="20270102061310 +0000" channel="LN_233F339E-2A7B-4F3B-8087-FE1D4EC8DC06">
     <title lang="en">Below the border.</title>
     <desc lang="en">When a ruthless outlaw murders a U.S. Marshal and escapes across the Mexican border, the Rough Riders are determined to bring him to justice. Marshal Buck Roberts goes undercover as a wanted criminal, Tim McCall poses as a cattle buyer, and Sandy Hopkins takes a job as a saloon handyman. Working behind enemy lines, the three lawmen uncover a dangerous gang and a plot to steal the Garcia family's valuable jewels.</desc>
@@ -4576,6 +4572,10 @@ Part of the Locked On Podcast Network</desc>
   <programme start="20270102080231 +0000" stop="20270102083611 +0000" channel="LN_233F339E-2A7B-4F3B-8087-FE1D4EC8DC06">
     <title lang="en">Buffalo Bill-, Jr S1E16 Grave of the Monsters</title>
     <desc lang="en">A professor and his men take a survey on the Navajo Reservation land so that they can get to the rock oil that is underneath the rocks</desc>
+  </programme>
+  <programme start="20270102083611 +0000" stop="20270102094355 +0000" channel="LN_233F339E-2A7B-4F3B-8087-FE1D4EC8DC06">
+    <title lang="en">Bullets and Saddles (1943)</title>
+    <desc lang="en">Hammond is after the Craig ranch and has framed Charlie Craig for murder. Mother Craig brings in the Range Busters to find out who the real murderer is</desc>
   </programme>
   <channel id="LN_2785E158-C3AB-48A3-9655-D78461C0FFA0">
     <display-name>Cowboy Classics</display-name>
@@ -4749,10 +4749,6 @@ Part of the Locked On Podcast Network</desc>
     <display-name>ONNJ On New Jersey</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/7AA30D66-C290-4871-874A-D6C8764FE96A/3-1x1.png" />
   </channel>
-  <programme start="20270102043219 +0000" stop="20270102050030 +0000" channel="LN_7AA30D66-C290-4871-874A-D6C8764FE96A">
-    <title lang="en">New Jersey Politics with Laura Jones</title>
-    <desc lang="en">Host Laura Jones speaks with Essex County Commissioner Brendan Gill about Governor Sherrill’s first year and looks ahead to the 2027 legislative elections. Plus, Assemblywoman Aura Dunn discusses New Jersey’s child care costs and her plan for preschool vouchers.</desc>
-  </programme>
   <programme start="20270102050030 +0000" stop="20270102053234 +0000" channel="LN_7AA30D66-C290-4871-874A-D6C8764FE96A">
     <title lang="en">ONNJ Sports</title>
     <desc lang="en">Will there be baseball in 2027? Former Phillies All-Star Mike Lieberthal, whose rookie year ended with the 1994 strike, talks about the MLB labor standoff, the salary-cap fight, and the Phillies’ chances this year. Only on ONNJ Sports.</desc>
@@ -4768,6 +4764,10 @@ Part of the Locked On Podcast Network</desc>
   <programme start="20270102063100 +0000" stop="20270102070030 +0000" channel="LN_7AA30D66-C290-4871-874A-D6C8764FE96A">
     <title lang="en">New Jersey Politics with Laura Jones</title>
     <desc lang="en">For more than 50 years, Rider University has hosted American Legion Jersey Boys State, one of the nation’s premier civic education programs. Now, delegates who complete it can earn three transferable college credits through a new companion course on New Jersey politics and government. Host Laura Jones speaks with Micah Rasmussen, Director of Rider’s Rebovich Institute for New Jersey Politics, about the exciting opportunity. Plus, New Jersey families are grappling with soaring childcare costs. Yarrow Willman-Cole, Workplace Justice Program Director at New Jersey Citizen Action, joins Laura to discuss why the Child Care Assistance Program remains a vital lifeline for low-income working families.</desc>
+  </programme>
+  <programme start="20270102070030 +0000" stop="20270102072958 +0000" channel="LN_7AA30D66-C290-4871-874A-D6C8764FE96A">
+    <title lang="en">Your New Jersey</title>
+    <desc lang="en">This week on Your New Jersey, we’re celebrating women across the Garden State with powerful stories, vital conversations, and community connection. First, Host Lisa Marie Falbo heads to NJPAC in Newark for Let’s Talk Women’s Health &amp; Wellness—an inspiring event focused on empowering women through expert-led discussions on medical care, self-care, and the power of community. Then in Paramus, the Demystify Menopause event creates a safe space for women to break the silence around menopause, learn from experts, and connect with others. Hosted by T.H. Irwin of Women for Women, the event featured speakers like journalist Tamsen Fadal and Dr. Tracy Verrico, Board-Certified OBGYN at BonDoy Gyno. Back in the studio, Lisa Marie sits down with Danielle Sherman-Lazar of Tenafly—mental health advocate, author of Mothers Are Made, and social media entrepreneur—to talk about the honest, often unspoken realities of motherhood and how embracing those challenges leads to stronger families.</desc>
   </programme>
   <channel id="LN_9D57FCBE-E0D1-4B54-BA1E-0FDC9BC238F3">
     <display-name>WTXF FOX 29 Philadelphia PA</display-name>
@@ -4797,10 +4797,6 @@ Part of the Locked On Podcast Network</desc>
     <display-name>NBC 10 Philadelphia News</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/823A7D6E-F4FE-49EA-B6B3-43B56DFE9D59/3-1x1.png" />
   </channel>
-  <programme start="20270102043400 +0000" stop="20270102050200 +0000" channel="LN_823A7D6E-F4FE-49EA-B6B3-43B56DFE9D59">
-    <title lang="en">11:30pm: NBC10 News</title>
-    <desc lang="en">Local news, weather and investigative stories impacting the Philadelphia area.</desc>
-  </programme>
   <programme start="20270102050200 +0000" stop="20270102053100 +0000" channel="LN_823A7D6E-F4FE-49EA-B6B3-43B56DFE9D59">
     <title lang="en">12AM: NBC10 Late News</title>
     <desc lang="en">Local news, weather and sports.</desc>
@@ -4816,6 +4812,10 @@ Part of the Locked On Podcast Network</desc>
   <programme start="20270102063000 +0000" stop="20270102070000 +0000" channel="LN_823A7D6E-F4FE-49EA-B6B3-43B56DFE9D59">
     <title lang="en">1:30AM: NBC10 Late News</title>
     <desc lang="en">Local news, weather and investigative stories impacting the Philadelphia area.</desc>
+  </programme>
+  <programme start="20270102070000 +0000" stop="20270102073000 +0000" channel="LN_823A7D6E-F4FE-49EA-B6B3-43B56DFE9D59">
+    <title lang="en">2AM: NBC10 Late News</title>
+    <desc lang="en">Local news, weather and sports.</desc>
   </programme>
   <channel id="LN_377229C8-C158-49BE-969B-08EB79FD1CB8">
     <display-name>CBS News Philadelphia</display-name>
@@ -4941,10 +4941,6 @@ Part of the Locked On Podcast Network</desc>
     <display-name>NBC 4 Washington News</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/CF38ADFE-0D8D-4E70-BC0B-39BF1303D2BA/3-1x1.png" />
   </channel>
-  <programme start="20270102043400 +0000" stop="20270102050200 +0000" channel="LN_CF38ADFE-0D8D-4E70-BC0B-39BF1303D2BA">
-    <title lang="en">4 More Context</title>
-    <desc lang="en">The big stories that are shaping your life can be complicated; Ted Oberg gives you more context.</desc>
-  </programme>
   <programme start="20270102050200 +0000" stop="20270102053100 +0000" channel="LN_CF38ADFE-0D8D-4E70-BC0B-39BF1303D2BA">
     <title lang="en">12AM: News4 Late News</title>
     <desc lang="en">The latest local news, weather and investigative stories impacting the community.</desc>
@@ -4959,6 +4955,10 @@ Part of the Locked On Podcast Network</desc>
   </programme>
   <programme start="20270102063000 +0000" stop="20270102070000 +0000" channel="LN_CF38ADFE-0D8D-4E70-BC0B-39BF1303D2BA">
     <title lang="en">1:30AM: News4 Late News</title>
+    <desc lang="en">The latest local news, weather and investigative stories impacting the community.</desc>
+  </programme>
+  <programme start="20270102070000 +0000" stop="20270102073000 +0000" channel="LN_CF38ADFE-0D8D-4E70-BC0B-39BF1303D2BA">
+    <title lang="en">2AM: News4 Late News</title>
     <desc lang="en">The latest local news, weather and investigative stories impacting the community.</desc>
   </programme>
   <channel id="LN_2A3827F4-2784-4890-A382-2091829FE1D0">
@@ -5037,10 +5037,6 @@ Part of the Locked On Podcast Network</desc>
     <display-name>NBC 10 Boston News</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/33EAA9E6-F15D-47AC-B395-F71E3C286097/3-1x1.png" />
   </channel>
-  <programme start="20270102043400 +0000" stop="20270102050100 +0000" channel="LN_33EAA9E6-F15D-47AC-B395-F71E3C286097">
-    <title lang="en">Hollywood Reeltime</title>
-    <desc lang="en">The ultimate destination for celebrity news, pop culture and Hollywood buzz as it happens.</desc>
-  </programme>
   <programme start="20270102050100 +0000" stop="20270102053500 +0000" channel="LN_33EAA9E6-F15D-47AC-B395-F71E3C286097">
     <title lang="en">12AM: NBC 10 Boston Late News</title>
     <desc lang="en">Local news, sports and weather.</desc>
@@ -5055,6 +5051,10 @@ Part of the Locked On Podcast Network</desc>
   </programme>
   <programme start="20270102064500 +0000" stop="20270102072000 +0000" channel="LN_33EAA9E6-F15D-47AC-B395-F71E3C286097">
     <title lang="en">1:30AM: NBC 10 Boston Late News</title>
+    <desc lang="en">Local news, sports and weather.</desc>
+  </programme>
+  <programme start="20270102072000 +0000" stop="20270102075500 +0000" channel="LN_33EAA9E6-F15D-47AC-B395-F71E3C286097">
+    <title lang="en">2AM: NBC 10 Boston Late News</title>
     <desc lang="en">Local news, sports and weather.</desc>
   </programme>
   <channel id="LN_A2A84DBC-D223-4281-B786-97920794366D">
@@ -5889,11 +5889,11 @@ Part of the Locked On Podcast Network</desc>
     <title lang="en">Your Voice, Your Stories</title>
     <desc lang="en">Welcome to &amp;quot;Your Voice, Your Stories&amp;quot;. A look at the people inspiring change throughout Maryland.</desc>
   </programme>
-  <programme start="20270103050000 +0000" stop="20270103060000 +0000" channel="LN_38D51640-B41E-4FC2-A69C-6C18C1FFEF65">
-    <title lang="en">WMAR 2 News Baltimore</title>
-    <desc lang="en">WMAR 2 News Baltimore</desc>
+  <programme start="20270103050000 +0000" stop="20270103093000 +0000" channel="LN_38D51640-B41E-4FC2-A69C-6C18C1FFEF65">
+    <title lang="en">WMAR-2 News: 24/7 News and Weather</title>
+    <desc lang="en">WMAR 2 news in Baltimore - The latest local and national news and local weather, traffic and sports.</desc>
   </programme>
-  <programme start="20270103060000 +0000" stop="20270103070000 +0000" channel="LN_38D51640-B41E-4FC2-A69C-6C18C1FFEF65">
+  <programme start="20270103093000 +0000" stop="20270103103000 +0000" channel="LN_38D51640-B41E-4FC2-A69C-6C18C1FFEF65">
     <title lang="en">WMAR 2 News Baltimore</title>
     <desc lang="en">WMAR 2 News Baltimore</desc>
   </programme>
@@ -7029,10 +7029,6 @@ Part of the Locked On Podcast Network</desc>
     <display-name>WDBJ Roanoke VA</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/357044F2-273F-4617-982D-682A68DAE89F/3-1x1.png" />
   </channel>
-  <programme start="20270102043500 +0000" stop="20270102051000 +0000" channel="LN_357044F2-273F-4617-982D-682A68DAE89F">
-    <title lang="en">WDBJ7 News at 11</title>
-    <desc lang="en">News and weather for Roanoke, Lynchburg, Danville, Blacksburg, Martinsville, Lexington, Christiansburg and more!</desc>
-  </programme>
   <programme start="20270102051000 +0000" stop="20270102053000 +0000" channel="LN_357044F2-273F-4617-982D-682A68DAE89F">
     <title lang="en">The Good Side</title>
     <desc lang="en">Feel good stories and positive news as told by local journalists across the country.</desc>
@@ -7047,6 +7043,10 @@ Part of the Locked On Podcast Network</desc>
   </programme>
   <programme start="20270102063000 +0000" stop="20270102070000 +0000" channel="LN_357044F2-273F-4617-982D-682A68DAE89F">
     <title lang="en">InvestigateTV+</title>
+    <desc lang="en">News and weather for Roanoke, Lynchburg, Danville, Blacksburg, Martinsville, Lexington, Christiansburg and more!</desc>
+  </programme>
+  <programme start="20270102070000 +0000" stop="20270102073500 +0000" channel="LN_357044F2-273F-4617-982D-682A68DAE89F">
+    <title lang="en">WDBJ7 News at 11</title>
     <desc lang="en">News and weather for Roanoke, Lynchburg, Danville, Blacksburg, Martinsville, Lexington, Christiansburg and more!</desc>
   </programme>
   <channel id="LN_15865460-FF09-45AC-9C4C-DD25792E73B4">
@@ -7893,10 +7893,6 @@ Part of the Locked On Podcast Network</desc>
     <display-name>WALB Albany GA</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/3E66FA56-69D3-4C02-93FA-2004BBB12A2A/3-1x1.png" />
   </channel>
-  <programme start="20270102043500 +0000" stop="20270102051000 +0000" channel="LN_3E66FA56-69D3-4C02-93FA-2004BBB12A2A">
-    <title lang="en">WALB News 10 at 11pm</title>
-    <desc lang="en">WALB News 10 delivers local news, First Alert Weather, sports, and community coverage for Albany and Southwest Georgia.</desc>
-  </programme>
   <programme start="20270102051000 +0000" stop="20270102054500 +0000" channel="LN_3E66FA56-69D3-4C02-93FA-2004BBB12A2A">
     <title lang="en">WALB News 10 at 11pm</title>
     <desc lang="en">WALB News 10 delivers local news, First Alert Weather, sports, and community coverage for Albany and Southwest Georgia.</desc>
@@ -7912,6 +7908,10 @@ Part of the Locked On Podcast Network</desc>
   <programme start="20270102065500 +0000" stop="20270102070000 +0000" channel="LN_3E66FA56-69D3-4C02-93FA-2004BBB12A2A">
     <title lang="en">InvestigateTV+</title>
     <desc lang="en">WALB News 10 delivers local news, First Alert Weather, sports, and community coverage for Albany and Southwest Georgia.</desc>
+  </programme>
+  <programme start="20270102070000 +0000" stop="20270102073000 +0000" channel="LN_3E66FA56-69D3-4C02-93FA-2004BBB12A2A">
+    <title lang="en">The Good Side Holiday Special</title>
+    <desc lang="en">Visiting unique people and places to share uplifting stories of holiday traditions and celebrations</desc>
   </programme>
   <channel id="LN_1FAD3163-F251-4D08-BC40-F3C10DF9F014">
     <display-name>Erie News Now</display-name>
@@ -8253,10 +8253,6 @@ Part of the Locked On Podcast Network</desc>
     <display-name>WLIO Hometown Stations Lima OH</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/4DB59408-532A-42B0-83E0-A6467B8159F0/3-1x1.png" />
   </channel>
-  <programme start="20270102050000 +0000" stop="20270102050500 +0000" channel="LN_4DB59408-532A-42B0-83E0-A6467B8159F0">
-    <title lang="en">Hometown Stations</title>
-    <desc lang="en">WLIO delivers local news, weather, sports, and community coverage for Lima and West Central Ohio.</desc>
-  </programme>
   <programme start="20270102050500 +0000" stop="20270102053000 +0000" channel="LN_4DB59408-532A-42B0-83E0-A6467B8159F0">
     <title lang="en">The Good Side</title>
     <desc lang="en">Feel good stories and positive news as told by local journalists across the country.</desc>
@@ -8272,6 +8268,10 @@ Part of the Locked On Podcast Network</desc>
   <programme start="20270102063000 +0000" stop="20270102070000 +0000" channel="LN_4DB59408-532A-42B0-83E0-A6467B8159F0">
     <title lang="en">InvestigateTV+</title>
     <desc lang="en">WLIO delivers local news, weather, sports, and community coverage for Lima and West Central Ohio.</desc>
+  </programme>
+  <programme start="20270102070000 +0000" stop="20270102073000 +0000" channel="LN_4DB59408-532A-42B0-83E0-A6467B8159F0">
+    <title lang="en">The Good Side Holiday Special</title>
+    <desc lang="en">Visiting unique people and places to share uplifting stories of holiday traditions and celebrations</desc>
   </programme>
   <channel id="LN_0D28EF91-44C8-428C-9E0C-B17923E77826">
     <display-name>WTAP Parkersburg WV</display-name>
@@ -8325,10 +8325,6 @@ Part of the Locked On Podcast Network</desc>
     <display-name>NBC 5 Chicago News</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/08812A65-416A-4230-9DB0-9AC0CEFF7E43/3-1x1.png" />
   </channel>
-  <programme start="20270102043400 +0000" stop="20270102050100 +0000" channel="LN_08812A65-416A-4230-9DB0-9AC0CEFF7E43">
-    <title lang="en">10:30PM: NBC 5 News</title>
-    <desc lang="en">The latest local news, weather and investigative stories impacting the Chicago area.</desc>
-  </programme>
   <programme start="20270102050100 +0000" stop="20270102053100 +0000" channel="LN_08812A65-416A-4230-9DB0-9AC0CEFF7E43">
     <title lang="en">11PM: NBC 5 Late News</title>
     <desc lang="en">The latest local news, weather and investigative stories impacting the Chicago area.</desc>
@@ -8343,6 +8339,10 @@ Part of the Locked On Podcast Network</desc>
   </programme>
   <programme start="20270102063000 +0000" stop="20270102070000 +0000" channel="LN_08812A65-416A-4230-9DB0-9AC0CEFF7E43">
     <title lang="en">12:30AM: NBC 5 Late News</title>
+    <desc lang="en">Local news, weather and investigative stories impacting the Chicago area.</desc>
+  </programme>
+  <programme start="20270102070000 +0000" stop="20270102073000 +0000" channel="LN_08812A65-416A-4230-9DB0-9AC0CEFF7E43">
+    <title lang="en">1AM: NBC 5 Late News</title>
     <desc lang="en">Local news, weather and investigative stories impacting the Chicago area.</desc>
   </programme>
   <channel id="LN_73A97059-3D2A-4FF2-BAEF-25ABCF777852">
@@ -8421,10 +8421,6 @@ Part of the Locked On Podcast Network</desc>
     <display-name>NBC 5 Dallas Fort Worth News</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/334973D2-6B09-417F-9AA7-4B1EA4C1538E/3-1x1.png" />
   </channel>
-  <programme start="20270102043400 +0000" stop="20270102050100 +0000" channel="LN_334973D2-6B09-417F-9AA7-4B1EA4C1538E">
-    <title lang="en">10:30PM NBC 5 News</title>
-    <desc lang="en">The latest local news, weather and investigative stories impacting the Dallas Fort-Worth area.</desc>
-  </programme>
   <programme start="20270102050100 +0000" stop="20270102053000 +0000" channel="LN_334973D2-6B09-417F-9AA7-4B1EA4C1538E">
     <title lang="en">11PM: NBC 5 Late News</title>
     <desc lang="en">Latest in local news, weather and investigative stories impacting the North Texas community.</desc>
@@ -8440,6 +8436,10 @@ Part of the Locked On Podcast Network</desc>
   <programme start="20270102063000 +0000" stop="20270102070000 +0000" channel="LN_334973D2-6B09-417F-9AA7-4B1EA4C1538E">
     <title lang="en">12:30AM: NBC 5 Late News</title>
     <desc lang="en">Latest in local news, weather and investigative stories impacting the North Texas community.</desc>
+  </programme>
+  <programme start="20270102070000 +0000" stop="20270102073000 +0000" channel="LN_334973D2-6B09-417F-9AA7-4B1EA4C1538E">
+    <title lang="en">Texas Today</title>
+    <desc lang="en">The latest local news, breaking updates, live events &amp; weather in the Dallas-Fort Worth area</desc>
   </programme>
   <channel id="LN_84476C88-6975-4C5E-B74A-641247ADA955">
     <display-name>CBS News Texas</display-name>
@@ -8685,10 +8685,6 @@ Part of the Locked On Podcast Network</desc>
     <display-name>WSMV Nashville TV</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/9CB3E4EA-E1FD-4174-B976-C06EDB5E1088/3-1x1.png" />
   </channel>
-  <programme start="20270102043500 +0000" stop="20270102051000 +0000" channel="LN_9CB3E4EA-E1FD-4174-B976-C06EDB5E1088">
-    <title lang="en">WSMV 4 News 10p</title>
-    <desc lang="en">Your source for live local news, weather, breaking news, sports, and more.</desc>
-  </programme>
   <programme start="20270102051000 +0000" stop="20270102054500 +0000" channel="LN_9CB3E4EA-E1FD-4174-B976-C06EDB5E1088">
     <title lang="en">WSMV 4 News 10p</title>
     <desc lang="en">Your source for live local news, weather, breaking news, sports, and more.</desc>
@@ -8704,6 +8700,10 @@ Part of the Locked On Podcast Network</desc>
   <programme start="20270102065500 +0000" stop="20270102070000 +0000" channel="LN_9CB3E4EA-E1FD-4174-B976-C06EDB5E1088">
     <title lang="en">InvestigateTV+</title>
     <desc lang="en">WSMV 4 delivers breaking news and weather for Nashville and Middle Tennessee.</desc>
+  </programme>
+  <programme start="20270102070000 +0000" stop="20270102073000 +0000" channel="LN_9CB3E4EA-E1FD-4174-B976-C06EDB5E1088">
+    <title lang="en">The Good Side Holiday Special</title>
+    <desc lang="en">Visiting unique people and places to share uplifting stories of holiday traditions and celebrations</desc>
   </programme>
   <channel id="LN_58EC44FA-E4A7-413D-A2A5-669E965BE63F">
     <display-name>WTVF Channel5 News Nashville</display-name>
@@ -8781,10 +8781,6 @@ Part of the Locked On Podcast Network</desc>
     <display-name>KAAL  6 News (ABC) Rochester MN</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/0DA6A863-18F9-41DF-BBDE-BB6B3FB5E340/3-1x1.png" />
   </channel>
-  <programme start="20270102043500 +0000" stop="20270102051000 +0000" channel="LN_0DA6A863-18F9-41DF-BBDE-BB6B3FB5E340">
-    <title lang="en">KAAL ABC 6 News and Weather for Southeast Minnesota and Northeast Iowa (REPEAT)</title>
-    <desc lang="en">Local news and weather for Southeast Minnesota and Northeast Iowa from KAAL ABC 6 News</desc>
-  </programme>
   <programme start="20270102051000 +0000" stop="20270102054500 +0000" channel="LN_0DA6A863-18F9-41DF-BBDE-BB6B3FB5E340">
     <title lang="en">KAAL ABC 6 News and Weather for Southeast Minnesota and Northeast Iowa (REPEAT)</title>
     <desc lang="en">Local news and weather for Southeast Minnesota and Northeast Iowa from KAAL ABC 6 News</desc>
@@ -8798,6 +8794,10 @@ Part of the Locked On Podcast Network</desc>
     <desc lang="en">Local news and weather for Southeast Minnesota and Northeast Iowa from KAAL ABC 6 News</desc>
   </programme>
   <programme start="20270102073000 +0000" stop="20270102080500 +0000" channel="LN_0DA6A863-18F9-41DF-BBDE-BB6B3FB5E340">
+    <title lang="en">KAAL ABC 6 News and Weather for Southeast Minnesota and Northeast Iowa (REPEAT)</title>
+    <desc lang="en">Local news and weather for Southeast Minnesota and Northeast Iowa from KAAL ABC 6 News</desc>
+  </programme>
+  <programme start="20270102080500 +0000" stop="20270102084500 +0000" channel="LN_0DA6A863-18F9-41DF-BBDE-BB6B3FB5E340">
     <title lang="en">KAAL ABC 6 News and Weather for Southeast Minnesota and Northeast Iowa (REPEAT)</title>
     <desc lang="en">Local news and weather for Southeast Minnesota and Northeast Iowa from KAAL ABC 6 News</desc>
   </programme>
@@ -9045,10 +9045,6 @@ Part of the Locked On Podcast Network</desc>
     <display-name>WBRC 6 News Birmingham AL</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/5169C24B-ABA5-4976-9D83-F99CD93A3EC4/3-1x1.png" />
   </channel>
-  <programme start="20270102043500 +0000" stop="20270102050500 +0000" channel="LN_5169C24B-ABA5-4976-9D83-F99CD93A3EC4">
-    <title lang="en">WBRC 6 News at 9p</title>
-    <desc lang="en">WBRC 6 Birmingham is On Your Side with local news, First Alert Weather, sports, and over 70 hours of live programming weekly.</desc>
-  </programme>
   <programme start="20270102050500 +0000" stop="20270102053500 +0000" channel="LN_5169C24B-ABA5-4976-9D83-F99CD93A3EC4">
     <title lang="en">WBRC 6 News at 930p</title>
     <desc lang="en">WBRC 6 Birmingham is On Your Side with local news, First Alert Weather, sports, and over 70 hours of live programming weekly.</desc>
@@ -9064,6 +9060,10 @@ Part of the Locked On Podcast Network</desc>
   <programme start="20270102063000 +0000" stop="20270102070000 +0000" channel="LN_5169C24B-ABA5-4976-9D83-F99CD93A3EC4">
     <title lang="en">InvestigateTV+</title>
     <desc lang="en">WBRC 6 Birmingham is On Your Side with local news, First Alert Weather, sports, and over 70 hours of live programming weekly.</desc>
+  </programme>
+  <programme start="20270102070000 +0000" stop="20270102073000 +0000" channel="LN_5169C24B-ABA5-4976-9D83-F99CD93A3EC4">
+    <title lang="en">The Good Side Holiday Special</title>
+    <desc lang="en">Visiting unique people and places to share uplifting stories of holiday traditions and celebrations</desc>
   </programme>
   <channel id="LN_554FD5C5-B7C9-4347-A3AC-8A1FF3ADF3D2">
     <display-name>Very Alabama by WVTM</display-name>
@@ -9093,14 +9093,6 @@ Part of the Locked On Podcast Network</desc>
     <display-name>KWTV News 9 Oklahoma City OK</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/FC423A2B-089E-44AA-8565-48317F0D8D6F/3-1x1.png" />
   </channel>
-  <programme start="20270102045119 +0000" stop="20270102050302 +0000" channel="LN_FC423A2B-089E-44AA-8565-48317F0D8D6F">
-    <title lang="en">News 9 at 10 PM: LIVE — 2027-01-01 — Part 1</title>
-    <desc lang="en">KWTV – News 9 – Oklahoma City. We keep Oklahomans safe, informed, and entertained.</desc>
-  </programme>
-  <programme start="20270102050302 +0000" stop="20270102051238 +0000" channel="LN_FC423A2B-089E-44AA-8565-48317F0D8D6F">
-    <title lang="en">News 9 at 10 PM: LIVE — 2027-01-01 — Part 2</title>
-    <desc lang="en">KWTV – News 9 – Oklahoma City. We keep Oklahomans safe, informed, and entertained.</desc>
-  </programme>
   <programme start="20270102051238 +0000" stop="20270102052421 +0000" channel="LN_FC423A2B-089E-44AA-8565-48317F0D8D6F">
     <title lang="en">News 9 at 10 PM: LIVE — 2027-01-01 — Part 1</title>
     <desc lang="en">KWTV – News 9 – Oklahoma City. We keep Oklahomans safe, informed, and entertained.</desc>
@@ -9110,6 +9102,14 @@ Part of the Locked On Podcast Network</desc>
     <desc lang="en">KWTV – News 9 – Oklahoma City. We keep Oklahomans safe, informed, and entertained.</desc>
   </programme>
   <programme start="20270102053357 +0000" stop="20270102054540 +0000" channel="LN_FC423A2B-089E-44AA-8565-48317F0D8D6F">
+    <title lang="en">News 9 at 10 PM: LIVE — 2027-01-01 — Part 1</title>
+    <desc lang="en">KWTV – News 9 – Oklahoma City. We keep Oklahomans safe, informed, and entertained.</desc>
+  </programme>
+  <programme start="20270102054540 +0000" stop="20270102055516 +0000" channel="LN_FC423A2B-089E-44AA-8565-48317F0D8D6F">
+    <title lang="en">News 9 at 10 PM: LIVE — 2027-01-01 — Part 2</title>
+    <desc lang="en">KWTV – News 9 – Oklahoma City. We keep Oklahomans safe, informed, and entertained.</desc>
+  </programme>
+  <programme start="20270102055516 +0000" stop="20270102060659 +0000" channel="LN_FC423A2B-089E-44AA-8565-48317F0D8D6F">
     <title lang="en">News 9 at 10 PM: LIVE — 2027-01-01 — Part 1</title>
     <desc lang="en">KWTV – News 9 – Oklahoma City. We keep Oklahomans safe, informed, and entertained.</desc>
   </programme>
@@ -9165,10 +9165,6 @@ Part of the Locked On Podcast Network</desc>
     <display-name>WVUE FOX 8 New Orleans LA</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/367C987D-0F5B-4633-8075-7F6AD39ABE6B/3-1x1.png" />
   </channel>
-  <programme start="20270102043500 +0000" stop="20270102051000 +0000" channel="LN_367C987D-0F5B-4633-8075-7F6AD39ABE6B">
-    <title lang="en">FOX 8 NEWS AT 10PM</title>
-    <desc lang="en">Watch LIVE newscasts and on-demand video from WVUE FOX 8 in New Orleans, Louisiana. The latest local news, weather, sports and everything else New Orleans is talking about.</desc>
-  </programme>
   <programme start="20270102051000 +0000" stop="20270102054500 +0000" channel="LN_367C987D-0F5B-4633-8075-7F6AD39ABE6B">
     <title lang="en">FOX 8 NEWS AT 10PM</title>
     <desc lang="en">Watch LIVE newscasts and on-demand video from WVUE FOX 8 in New Orleans, Louisiana. The latest local news, weather, sports and everything else New Orleans is talking about.</desc>
@@ -9184,6 +9180,10 @@ Part of the Locked On Podcast Network</desc>
   <programme start="20270102063000 +0000" stop="20270102070000 +0000" channel="LN_367C987D-0F5B-4633-8075-7F6AD39ABE6B">
     <title lang="en">InvestigateTV+</title>
     <desc lang="en">Watch LIVE newscasts and on-demand video from WVUE FOX 8 in New Orleans, Louisiana. The latest local news, weather, sports and everything else New Orleans is talking about.</desc>
+  </programme>
+  <programme start="20270102070000 +0000" stop="20270102073000 +0000" channel="LN_367C987D-0F5B-4633-8075-7F6AD39ABE6B">
+    <title lang="en">The Good Side Holiday Special</title>
+    <desc lang="en">Visiting unique people and places to share uplifting stories of holiday traditions and celebrations</desc>
   </programme>
   <channel id="LN_D5860FC9-13A8-44C3-A0B5-DAE9E14D42A8">
     <display-name>WWL CBS 4 New Orleans LA</display-name>
@@ -9357,14 +9357,6 @@ Part of the Locked On Podcast Network</desc>
     <display-name>KOTV News On 6 Tulsa OK</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/6EE5694A-FBED-4DCA-934B-A5FC72C1C214/3-1x1.png" />
   </channel>
-  <programme start="20270102045135 +0000" stop="20270102050542 +0000" channel="LN_6EE5694A-FBED-4DCA-934B-A5FC72C1C214">
-    <title lang="en">News On 6 at 10 PM: LIVE — 2027-01-01 — Part 1</title>
-    <desc lang="en">KOTV – News On 6 – Tulsa. We keep Oklahomans safe, informed, and entertained.</desc>
-  </programme>
-  <programme start="20270102050542 +0000" stop="20270102051310 +0000" channel="LN_6EE5694A-FBED-4DCA-934B-A5FC72C1C214">
-    <title lang="en">News On 6 at 10 PM: LIVE — 2027-01-01 — Part 2</title>
-    <desc lang="en">KOTV – News On 6 – Tulsa. We keep Oklahomans safe, informed, and entertained.</desc>
-  </programme>
   <programme start="20270102051310 +0000" stop="20270102052717 +0000" channel="LN_6EE5694A-FBED-4DCA-934B-A5FC72C1C214">
     <title lang="en">News On 6 at 10 PM: LIVE — 2027-01-01 — Part 1</title>
     <desc lang="en">KOTV – News On 6 – Tulsa. We keep Oklahomans safe, informed, and entertained.</desc>
@@ -9374,6 +9366,14 @@ Part of the Locked On Podcast Network</desc>
     <desc lang="en">KOTV – News On 6 – Tulsa. We keep Oklahomans safe, informed, and entertained.</desc>
   </programme>
   <programme start="20270102053445 +0000" stop="20270102054852 +0000" channel="LN_6EE5694A-FBED-4DCA-934B-A5FC72C1C214">
+    <title lang="en">News On 6 at 10 PM: LIVE — 2027-01-01 — Part 1</title>
+    <desc lang="en">KOTV – News On 6 – Tulsa. We keep Oklahomans safe, informed, and entertained.</desc>
+  </programme>
+  <programme start="20270102054852 +0000" stop="20270102055620 +0000" channel="LN_6EE5694A-FBED-4DCA-934B-A5FC72C1C214">
+    <title lang="en">News On 6 at 10 PM: LIVE — 2027-01-01 — Part 2</title>
+    <desc lang="en">KOTV – News On 6 – Tulsa. We keep Oklahomans safe, informed, and entertained.</desc>
+  </programme>
+  <programme start="20270102055620 +0000" stop="20270102060000 +0000" channel="LN_6EE5694A-FBED-4DCA-934B-A5FC72C1C214">
     <title lang="en">News On 6 at 10 PM: LIVE — 2027-01-01 — Part 1</title>
     <desc lang="en">KOTV – News On 6 – Tulsa. We keep Oklahomans safe, informed, and entertained.</desc>
   </programme>
@@ -9573,10 +9573,6 @@ Part of the Locked On Podcast Network</desc>
     <display-name>KWCH 12 News Wichita KS</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/889B430D-0302-495F-BBE5-1AB6F84C9C11/3-1x1.png" />
   </channel>
-  <programme start="20270102050000 +0000" stop="20270102050500 +0000" channel="LN_889B430D-0302-495F-BBE5-1AB6F84C9C11">
-    <title lang="en">The Good Side</title>
-    <desc lang="en">Feel good stories and positive news as told by local journalists across the country.</desc>
-  </programme>
   <programme start="20270102050500 +0000" stop="20270102060500 +0000" channel="LN_889B430D-0302-495F-BBE5-1AB6F84C9C11">
     <title lang="en">12 News at 9:00 PM</title>
     <desc lang="en">12 News at 9:00 PM</desc>
@@ -9593,14 +9589,14 @@ Part of the Locked On Podcast Network</desc>
     <title lang="en">Uncovered: ANF Investigates</title>
     <desc lang="en">KWCH 12 News is your way to stay on top of Wichita, Kansas news and weather.</desc>
   </programme>
+  <programme start="20270102073500 +0000" stop="20270102080000 +0000" channel="LN_889B430D-0302-495F-BBE5-1AB6F84C9C11">
+    <title lang="en">12 News at 10:00pm</title>
+    <desc lang="en">Latest news and weather from Kansas and around the world.</desc>
+  </programme>
   <channel id="LN_89B19066-6E5A-4208-BD11-5E286650C3F9">
     <display-name>WOWT First Alert 6 Omaha NE</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/89B19066-6E5A-4208-BD11-5E286650C3F9/3-1x1.png" />
   </channel>
-  <programme start="20270102043500 +0000" stop="20270102051000 +0000" channel="LN_89B19066-6E5A-4208-BD11-5E286650C3F9">
-    <title lang="en">First Alert 6 at 10</title>
-    <desc lang="en">First Alert 6 at 10</desc>
-  </programme>
   <programme start="20270102051000 +0000" stop="20270102060000 +0000" channel="LN_89B19066-6E5A-4208-BD11-5E286650C3F9">
     <title lang="en">First Alert Weather</title>
     <desc lang="en">The latest forecast from the First Alert 6 Weather Team</desc>
@@ -9615,6 +9611,10 @@ Part of the Locked On Podcast Network</desc>
   </programme>
   <programme start="20270102110000 +0000" stop="20270102113000 +0000" channel="LN_89B19066-6E5A-4208-BD11-5E286650C3F9">
     <title lang="en">The Good Side</title>
+    <desc lang="en">Breaking news and weather from WOWT First Alert 6 News in Omaha.</desc>
+  </programme>
+  <programme start="20270102113000 +0000" stop="20270102120000 +0000" channel="LN_89B19066-6E5A-4208-BD11-5E286650C3F9">
+    <title lang="en">Uncovered: ANF Investigates</title>
     <desc lang="en">Breaking news and weather from WOWT First Alert 6 News in Omaha.</desc>
   </programme>
   <channel id="LN_1A342AB7-0D5B-46F8-B935-71E8F5F4FB71">
@@ -9658,8 +9658,8 @@ Part of the Locked On Podcast Network</desc>
     <desc lang="en">KMTV 3 News Now in Omaha - The latest local and national news and local weather, traffic and sports.</desc>
   </programme>
   <programme start="20270103050000 +0000" stop="20270103060000 +0000" channel="LN_FB66B3F7-0DD0-4A4D-80E9-17E4D4D75121">
-    <title lang="en">KMTV 3 News Now Omaha</title>
-    <desc lang="en">KMTV 3 News Now Omaha</desc>
+    <title lang="en">3 News Now</title>
+    <desc lang="en">KMTV 3 News Now in Omaha - The latest local and national news and local weather, traffic and sports.</desc>
   </programme>
   <programme start="20270103060000 +0000" stop="20270103070000 +0000" channel="LN_FB66B3F7-0DD0-4A4D-80E9-17E4D4D75121">
     <title lang="en">KMTV 3 News Now Omaha</title>
@@ -10005,10 +10005,6 @@ Part of the Locked On Podcast Network</desc>
     <display-name>KCRG Cedar Rapids IA</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/AC7322E6-68B8-4CEC-A34E-E0EDD73D4486/3-1x1.png" />
   </channel>
-  <programme start="20270102043500 +0000" stop="20270102051000 +0000" channel="LN_AC7322E6-68B8-4CEC-A34E-E0EDD73D4486">
-    <title lang="en">KCRG-TV9 News @ 10PM</title>
-    <desc lang="en">News, sports and weather from KCRG-TV9, Eastern Iowa's top news station, available and ready when you are.</desc>
-  </programme>
   <programme start="20270102051000 +0000" stop="20270102053000 +0000" channel="LN_AC7322E6-68B8-4CEC-A34E-E0EDD73D4486">
     <title lang="en">The Good Side</title>
     <desc lang="en">Feel good stories and positive news as told by local journalists across the country.</desc>
@@ -10024,6 +10020,10 @@ Part of the Locked On Podcast Network</desc>
   <programme start="20270102063000 +0000" stop="20270102070000 +0000" channel="LN_AC7322E6-68B8-4CEC-A34E-E0EDD73D4486">
     <title lang="en">InvestigateTV+</title>
     <desc lang="en">News, sports and weather from KCRG-TV9, Eastern Iowa's top news station, available and ready when you are.</desc>
+  </programme>
+  <programme start="20270102070000 +0000" stop="20270102073000 +0000" channel="LN_AC7322E6-68B8-4CEC-A34E-E0EDD73D4486">
+    <title lang="en">The Good Side Holiday Special</title>
+    <desc lang="en">Visiting unique people and places to share uplifting stories of holiday traditions and celebrations</desc>
   </programme>
   <channel id="LN_80CDAFD0-0E03-4F0E-9BE7-6BF504D4F3D3">
     <display-name>KWWL Waterloo, IA</display-name>
@@ -10173,10 +10173,6 @@ Part of the Locked On Podcast Network</desc>
     <display-name>KWQC Davenport IA</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/CD7F670E-A59F-4030-B236-5B938A0A7CC1/3-1x1.png" />
   </channel>
-  <programme start="20270102043500 +0000" stop="20270102051000 +0000" channel="LN_CD7F670E-A59F-4030-B236-5B938A0A7CC1">
-    <title lang="en">KWQC News at 10P</title>
-    <desc lang="en">The day's major news events affecting the city, the state and the nation, along with late breaking stories from around the globe are presented by the KWQC nightly news team, as well as the latest weather information and tomorrow's forecast.</desc>
-  </programme>
   <programme start="20270102051000 +0000" stop="20270102054000 +0000" channel="LN_CD7F670E-A59F-4030-B236-5B938A0A7CC1">
     <title lang="en">First Alert: Winter Ready</title>
     <desc lang="en">KWQC News delivers news, weather, and traffic for Davenport and Quad Cities.</desc>
@@ -10192,6 +10188,10 @@ Part of the Locked On Podcast Network</desc>
   <programme start="20270102063000 +0000" stop="20270102070000 +0000" channel="LN_CD7F670E-A59F-4030-B236-5B938A0A7CC1">
     <title lang="en">InvestigateTV+</title>
     <desc lang="en">KWQC News delivers news, weather, and traffic for Davenport and Quad Cities.</desc>
+  </programme>
+  <programme start="20270102070000 +0000" stop="20270102073000 +0000" channel="LN_CD7F670E-A59F-4030-B236-5B938A0A7CC1">
+    <title lang="en">The Good Side Holiday Special</title>
+    <desc lang="en">Visiting unique people and places to share uplifting stories of holiday traditions and celebrations</desc>
   </programme>
   <channel id="LN_4965D1BE-F8C2-4127-AAF5-5A5A935C0A06">
     <display-name>WQAD ABC 8 Quad Cities</display-name>
@@ -10221,10 +10221,6 @@ Part of the Locked On Podcast Network</desc>
     <display-name>KLTV Tyler TX</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/4D4111D3-CB3F-4639-B3C2-B70D4982F6E2/3-1x1.png" />
   </channel>
-  <programme start="20270102043500 +0000" stop="20270102050500 +0000" channel="LN_4D4111D3-CB3F-4639-B3C2-B70D4982F6E2">
-    <title lang="en">East Texas Tonight</title>
-    <desc lang="en">KLTV 7 delivers local news, First Alert Weather, sports, and community coverage for Tyler, Longview, and communities across East Texas.</desc>
-  </programme>
   <programme start="20270102050500 +0000" stop="20270102053000 +0000" channel="LN_4D4111D3-CB3F-4639-B3C2-B70D4982F6E2">
     <title lang="en">The Good Side</title>
     <desc lang="en">Feel good stories and positive news as told by local journalists across the country.</desc>
@@ -10240,6 +10236,10 @@ Part of the Locked On Podcast Network</desc>
   <programme start="20270102063000 +0000" stop="20270102070000 +0000" channel="LN_4D4111D3-CB3F-4639-B3C2-B70D4982F6E2">
     <title lang="en">InvestigateTV+</title>
     <desc lang="en">KLTV 7 delivers local news, First Alert Weather, sports, and community coverage for Tyler, Longview, and communities across East Texas.</desc>
+  </programme>
+  <programme start="20270102070000 +0000" stop="20270102073000 +0000" channel="LN_4D4111D3-CB3F-4639-B3C2-B70D4982F6E2">
+    <title lang="en">The Good Side Holiday Special</title>
+    <desc lang="en">Visiting unique people and places to share uplifting stories of holiday traditions and celebrations</desc>
   </programme>
   <channel id="LN_DBD0E319-0ABD-4F0A-8529-6F98E656F7DE">
     <display-name>KYTX CBS 19 Tyler TX</display-name>
@@ -10269,10 +10269,6 @@ Part of the Locked On Podcast Network</desc>
     <display-name>KSNB Local4 News Lincoln NE</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/E662C767-8FE9-4979-BCFC-1E3B8D02B8D1/3-1x1.png" />
   </channel>
-  <programme start="20270102043500 +0000" stop="20270102051000 +0000" channel="LN_E662C767-8FE9-4979-BCFC-1E3B8D02B8D1">
-    <title lang="en">Local4 News at 10</title>
-    <desc lang="en">Watch KSNB Local4 live and on demand, covering news, weather and sports stories from Grand Island, Hastings and Kearney, Nebraska.</desc>
-  </programme>
   <programme start="20270102051000 +0000" stop="20270102053000 +0000" channel="LN_E662C767-8FE9-4979-BCFC-1E3B8D02B8D1">
     <title lang="en">The Good Side</title>
     <desc lang="en">Feel good stories and positive news as told by local journalists across the country.</desc>
@@ -10288,6 +10284,10 @@ Part of the Locked On Podcast Network</desc>
   <programme start="20270102063000 +0000" stop="20270102070000 +0000" channel="LN_E662C767-8FE9-4979-BCFC-1E3B8D02B8D1">
     <title lang="en">InvestigateTV+</title>
     <desc lang="en">Watch KSNB Local4 live and on demand, covering news, weather and sports stories from Grand Island, Hastings and Kearney, Nebraska.</desc>
+  </programme>
+  <programme start="20270102070000 +0000" stop="20270102073000 +0000" channel="LN_E662C767-8FE9-4979-BCFC-1E3B8D02B8D1">
+    <title lang="en">The Good Side Holiday Special</title>
+    <desc lang="en">Visiting unique people and places to share uplifting stories of holiday traditions and celebrations</desc>
   </programme>
   <channel id="LN_665149C0-699E-4C9C-B238-04073F62EC69">
     <display-name>KOLN Lincoln NE</display-name>
@@ -10509,10 +10509,6 @@ Part of the Locked On Podcast Network</desc>
     <display-name>WSAW Wausau WI</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/F691AD94-E8B6-4A96-9AFF-4F3C8DF0EB8E/3-1x1.png" />
   </channel>
-  <programme start="20270102043500 +0000" stop="20270102051000 +0000" channel="LN_F691AD94-E8B6-4A96-9AFF-4F3C8DF0EB8E">
-    <title lang="en">NewsChannel 7 at 10pm</title>
-    <desc lang="en">NewsChannel 7 brings you a look at the day's top stories and latest breaking news from central Wisconsin and beyond. Plus, your First Alert forecast and more!</desc>
-  </programme>
   <programme start="20270102051000 +0000" stop="20270102054500 +0000" channel="LN_F691AD94-E8B6-4A96-9AFF-4F3C8DF0EB8E">
     <title lang="en">NewsChannel 7 at 10pm</title>
     <desc lang="en">NewsChannel 7 brings you a look at the day's top stories and latest breaking news from central Wisconsin and beyond. Plus, your First Alert forecast and more!</desc>
@@ -10528,6 +10524,10 @@ Part of the Locked On Podcast Network</desc>
   <programme start="20270102065500 +0000" stop="20270102070000 +0000" channel="LN_F691AD94-E8B6-4A96-9AFF-4F3C8DF0EB8E">
     <title lang="en">InvestigateTV+</title>
     <desc lang="en">Local News and your local First Alert Weather Forecast from central Wisconsin. Watch live newscasts, as well as video from all local events, news, weather and sports.</desc>
+  </programme>
+  <programme start="20270102070000 +0000" stop="20270102073000 +0000" channel="LN_F691AD94-E8B6-4A96-9AFF-4F3C8DF0EB8E">
+    <title lang="en">The Good Side Holiday Special</title>
+    <desc lang="en">Visiting unique people and places to share uplifting stories of holiday traditions and celebrations</desc>
   </programme>
   <channel id="LN_49EDCA6F-4FD2-47FB-84BB-A3771C5FE9CE">
     <display-name>WAOW Wausau, WI</display-name>
@@ -10557,10 +10557,6 @@ Part of the Locked On Podcast Network</desc>
     <display-name>WTVA (NBC) News 9 Tupelo, MS</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/9AE87B05-8AB3-469F-B624-7B4AB249C471/3-1x1.png" />
   </channel>
-  <programme start="20270102043500 +0000" stop="20270102051000 +0000" channel="LN_9AE87B05-8AB3-469F-B624-7B4AB249C471">
-    <title lang="en">(Replay) WTVA 9 News at 10:00</title>
-    <desc lang="en">Replay of Jan. 1 10 PM newscast</desc>
-  </programme>
   <programme start="20270102051000 +0000" stop="20270102054500 +0000" channel="LN_9AE87B05-8AB3-469F-B624-7B4AB249C471">
     <title lang="en">(Replay) WTVA 9 News at 10:00</title>
     <desc lang="en">Replay of Jan. 1 10 PM newscast</desc>
@@ -10577,14 +10573,14 @@ Part of the Locked On Podcast Network</desc>
     <title lang="en">(Replay) WTVA 9 News at 10:00</title>
     <desc lang="en">Replay of Jan. 1 10 PM newscast</desc>
   </programme>
+  <programme start="20270102073000 +0000" stop="20270102080500 +0000" channel="LN_9AE87B05-8AB3-469F-B624-7B4AB249C471">
+    <title lang="en">(Replay) WTVA 9 News at 10:00</title>
+    <desc lang="en">Replay of Jan. 1 10 PM newscast</desc>
+  </programme>
   <channel id="LN_CE1D9397-FD19-48FE-9078-16B32B38DA6F">
     <display-name>KMIZ ABC 17 News Columbia MO</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/CE1D9397-FD19-48FE-9078-16B32B38DA6F/3-1x1.png" />
   </channel>
-  <programme start="20270102043500 +0000" stop="20270102051000 +0000" channel="LN_CE1D9397-FD19-48FE-9078-16B32B38DA6F">
-    <title lang="en">ABC 17 News at 10</title>
-    <desc lang="en">The day's major news events affecting the city, the state and the nation, along with late-breaking stories from around the globe are presented by the ABC 17 Nightly News Team, as well as the latest weather information and tomorrow's forecast.</desc>
-  </programme>
   <programme start="20270102051000 +0000" stop="20270102054500 +0000" channel="LN_CE1D9397-FD19-48FE-9078-16B32B38DA6F">
     <title lang="en">ABC 17 News at 10</title>
     <desc lang="en">The day's major news events affecting the city, the state and the nation, along with late-breaking stories from around the globe are presented by the ABC 17 Nightly News Team, as well as the latest weather information and tomorrow's forecast.</desc>
@@ -10598,6 +10594,10 @@ Part of the Locked On Podcast Network</desc>
     <desc lang="en">The day's major news events affecting the city, the state and the nation, along with late-breaking stories from around the globe are presented by the ABC 17 Nightly News Team, as well as the latest weather information and tomorrow's forecast.</desc>
   </programme>
   <programme start="20270102063500 +0000" stop="20270102071000 +0000" channel="LN_CE1D9397-FD19-48FE-9078-16B32B38DA6F">
+    <title lang="en">ABC 17 News at 10</title>
+    <desc lang="en">The day's major news events affecting the city, the state and the nation, along with late-breaking stories from around the globe are presented by the ABC 17 Nightly News Team, as well as the latest weather information and tomorrow's forecast.</desc>
+  </programme>
+  <programme start="20270102071000 +0000" stop="20270102074500 +0000" channel="LN_CE1D9397-FD19-48FE-9078-16B32B38DA6F">
     <title lang="en">ABC 17 News at 10</title>
     <desc lang="en">The day's major news events affecting the city, the state and the nation, along with late-breaking stories from around the globe are presented by the ABC 17 Nightly News Team, as well as the latest weather information and tomorrow's forecast.</desc>
   </programme>
@@ -10677,10 +10677,6 @@ Part of the Locked On Podcast Network</desc>
     <display-name>KCBD NewsChannel 11 Lubbock TX</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/52E2BE11-8109-4365-A20F-DDADDF0D184C/3-1x1.png" />
   </channel>
-  <programme start="20270102043420 +0000" stop="20270102050920 +0000" channel="LN_52E2BE11-8109-4365-A20F-DDADDF0D184C">
-    <title lang="en">NewsChannel 11 at Ten</title>
-    <desc lang="en">Local Lubbock news, First Alert weather, high school and Texas Tech sports</desc>
-  </programme>
   <programme start="20270102050920 +0000" stop="20270102053000 +0000" channel="LN_52E2BE11-8109-4365-A20F-DDADDF0D184C">
     <title lang="en">The Good Side</title>
     <desc lang="en">Feel good stories and positive news as told by local journalists across the country.</desc>
@@ -10696,6 +10692,10 @@ Part of the Locked On Podcast Network</desc>
   <programme start="20270102063000 +0000" stop="20270102070000 +0000" channel="LN_52E2BE11-8109-4365-A20F-DDADDF0D184C">
     <title lang="en">InvestigateTV+</title>
     <desc lang="en">KCBD NewsChannel 11 is your source for breaking news and severe weather updates.</desc>
+  </programme>
+  <programme start="20270102070000 +0000" stop="20270102073000 +0000" channel="LN_52E2BE11-8109-4365-A20F-DDADDF0D184C">
+    <title lang="en">The Good Side Holiday Special</title>
+    <desc lang="en">Visiting unique people and places to share uplifting stories of holiday traditions and celebrations</desc>
   </programme>
   <channel id="LN_C91E93B9-A2C1-4347-A929-EF863CBDB3F9">
     <display-name>WIBW Topeka KS</display-name>
@@ -11085,10 +11085,6 @@ Part of the Locked On Podcast Network</desc>
     <display-name>KPLC 7 News Lake Charles LA</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/DB1D4013-A2B4-47BD-AF62-17429BD403EE/3-1x1.png" />
   </channel>
-  <programme start="20270102043500 +0000" stop="20270102051000 +0000" channel="LN_DB1D4013-A2B4-47BD-AF62-17429BD403EE">
-    <title lang="en">7News Nightcast</title>
-    <desc lang="en">The day's news headlines, late-breaking reports, and local stories of interest in the Lake Charles area are presented by the 7News Nightcast Team along with the weather forecast, the latest in business and finance, and sports scores.</desc>
-  </programme>
   <programme start="20270102051000 +0000" stop="20270102053000 +0000" channel="LN_DB1D4013-A2B4-47BD-AF62-17429BD403EE">
     <title lang="en">The Good Side</title>
     <desc lang="en">Feel good stories and positive news as told by local journalists across the country.</desc>
@@ -11104,6 +11100,10 @@ Part of the Locked On Podcast Network</desc>
   <programme start="20270102063000 +0000" stop="20270102070000 +0000" channel="LN_DB1D4013-A2B4-47BD-AF62-17429BD403EE">
     <title lang="en">InvestigateTV+</title>
     <desc lang="en">KPLC 7 News delivers local news coverage for Lake Charles and Southwest Louisiana. Live newscasts featuring breaking news, local news stories, weather and sports.</desc>
+  </programme>
+  <programme start="20270102070000 +0000" stop="20270102073000 +0000" channel="LN_DB1D4013-A2B4-47BD-AF62-17429BD403EE">
+    <title lang="en">The Good Side Holiday Special</title>
+    <desc lang="en">Visiting unique people and places to share uplifting stories of holiday traditions and celebrations</desc>
   </programme>
   <channel id="LN_B2426E9E-D4FD-457C-BEBB-1A10CB54BAD3">
     <display-name>WBKO Bowling Green KY</display-name>
@@ -11133,10 +11133,6 @@ Part of the Locked On Podcast Network</desc>
     <display-name>KAIT K8 News Jonesboro AR</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/70E8964B-ED6C-4AA2-B381-93710407559C/3-1x1.png" />
   </channel>
-  <programme start="20270102043500 +0000" stop="20270102051000 +0000" channel="LN_70E8964B-ED6C-4AA2-B381-93710407559C">
-    <title lang="en">K8 News at 10pm</title>
-    <desc lang="en">K8 Now provides live, local newscasts from Jonesboro, Arkansas.</desc>
-  </programme>
   <programme start="20270102051000 +0000" stop="20270102054500 +0000" channel="LN_70E8964B-ED6C-4AA2-B381-93710407559C">
     <title lang="en">K8 News at 10pm</title>
     <desc lang="en">K8 Now provides live, local newscasts from Jonesboro, Arkansas.</desc>
@@ -11150,6 +11146,10 @@ Part of the Locked On Podcast Network</desc>
     <desc lang="en">K8 Now provides live, local newscasts from Jonesboro, Arkansas.</desc>
   </programme>
   <programme start="20270102065500 +0000" stop="20270102073000 +0000" channel="LN_70E8964B-ED6C-4AA2-B381-93710407559C">
+    <title lang="en">K8 News at 10pm</title>
+    <desc lang="en">K8 Now provides live, local newscasts from Jonesboro, Arkansas.</desc>
+  </programme>
+  <programme start="20270102073000 +0000" stop="20270102080500 +0000" channel="LN_70E8964B-ED6C-4AA2-B381-93710407559C">
     <title lang="en">K8 News at 10pm</title>
     <desc lang="en">K8 Now provides live, local newscasts from Jonesboro, Arkansas.</desc>
   </programme>
@@ -12021,10 +12021,6 @@ Part of the Locked On Podcast Network</desc>
     <display-name>KTVH News Helena</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/2D5C8F57-B650-4F77-A837-4DE7F4EF97FD/3-1x1.png" />
   </channel>
-  <programme start="20270102040000 +0000" stop="20270102050030 +0000" channel="LN_2D5C8F57-B650-4F77-A837-4DE7F4EF97FD">
-    <title lang="en">The Great Migration</title>
-    <desc lang="en">Explore a story you thought you knew, but re-organized and decoded through numbers loaded with mind-blowing factoids and stats, entertaining expert interviews, and infographics injected with cheeky humor.</desc>
-  </programme>
   <programme start="20270102050030 +0000" stop="20270102053500 +0000" channel="LN_2D5C8F57-B650-4F77-A837-4DE7F4EF97FD">
     <title lang="en">MTN News at 10:00</title>
     <desc lang="en">Local news for Helena, Montana</desc>
@@ -12038,6 +12034,10 @@ Part of the Locked On Podcast Network</desc>
     <desc lang="en">The wildest, wackiest, and most jaw-dropping videos. From dangerous severe weather, to heart-stopping close calls and adorable animal antics - all caught on camera.</desc>
   </programme>
   <programme start="20270102063000 +0000" stop="20270102070000 +0000" channel="LN_2D5C8F57-B650-4F77-A837-4DE7F4EF97FD">
+    <title lang="en">Caught On Clips</title>
+    <desc lang="en">The wildest, wackiest, and most jaw-dropping videos. From dangerous severe weather, to heart-stopping close calls and adorable animal antics - all caught on camera.</desc>
+  </programme>
+  <programme start="20270102070000 +0000" stop="20270102073000 +0000" channel="LN_2D5C8F57-B650-4F77-A837-4DE7F4EF97FD">
     <title lang="en">Caught On Clips</title>
     <desc lang="en">The wildest, wackiest, and most jaw-dropping videos. From dangerous severe weather, to heart-stopping close calls and adorable animal antics - all caught on camera.</desc>
   </programme>
@@ -12141,10 +12141,6 @@ Part of the Locked On Podcast Network</desc>
     <display-name>KPAX News Missoula</display-name>
     <icon src="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/8DAED648-2C6D-4150-8DE5-70B80442253B/3-1x1.png" />
   </channel>
-  <programme start="20270102040000 +0000" stop="20270102050030 +0000" channel="LN_8DAED648-2C6D-4150-8DE5-70B80442253B">
-    <title lang="en">The Great Migration</title>
-    <desc lang="en">Explore a story you thought you knew, but re-organized and decoded through numbers loaded with mind-blowing factoids and stats, entertaining expert interviews, and infographics injected with cheeky humor.</desc>
-  </programme>
   <programme start="20270102050030 +0000" stop="20270102053500 +0000" channel="LN_8DAED648-2C6D-4150-8DE5-70B80442253B">
     <title lang="en">MTN 10:00 News</title>
     <desc lang="en">KPAX News in Missoula - The latest local and national news and local weather, traffic and sports.</desc>
@@ -12158,6 +12154,10 @@ Part of the Locked On Podcast Network</desc>
     <desc lang="en">The wildest, wackiest, and most jaw-dropping videos. From dangerous severe weather, to heart-stopping close calls and adorable animal antics - all caught on camera.</desc>
   </programme>
   <programme start="20270102063000 +0000" stop="20270102070000 +0000" channel="LN_8DAED648-2C6D-4150-8DE5-70B80442253B">
+    <title lang="en">Caught On Clips</title>
+    <desc lang="en">The wildest, wackiest, and most jaw-dropping videos. From dangerous severe weather, to heart-stopping close calls and adorable animal antics - all caught on camera.</desc>
+  </programme>
+  <programme start="20270102070000 +0000" stop="20270102073000 +0000" channel="LN_8DAED648-2C6D-4150-8DE5-70B80442253B">
     <title lang="en">Caught On Clips</title>
     <desc lang="en">The wildest, wackiest, and most jaw-dropping videos. From dangerous severe weather, to heart-stopping close calls and adorable animal antics - all caught on camera.</desc>
   </programme>
